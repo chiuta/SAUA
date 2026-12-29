@@ -1,0 +1,355 @@
+{
+  "id": "saua",
+  "name": "ȘAUA",
+  "tagline": "parcări, reparații și închirieri de biciclete",
+  "singular": "Punct pentru biciclete",
+  "icon": "🚲",
+  "color": "#558b2f",
+  "data": "https://chiuta.ro/vatra-date/saua/",
+  "tag": "vatra-saua",
+  "version": "0.6.0",
+  "fields": {
+    "amenity": "Tip",
+    "shop": "Tip",
+    "bicycle_parking": "Fel de rastel",
+    "capacity": "Locuri",
+    "covered": "Acoperit",
+    "fee": "Cu plată",
+    "service:bicycle:repair": "Reparații",
+    "service:bicycle:pump": "Pompă",
+    "opening_hours": "Program",
+    "phone": "Telefon",
+    "operator": "Operator"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "limited": "parțial",
+    "bicycle_parking": "parcare de biciclete",
+    "bicycle_repair_station": "stație de reparații self-service",
+    "bicycle_rental": "închiriere de biciclete",
+    "bicycle": "magazin de biciclete",
+    "stands": "suporturi",
+    "wall_loops": "suport de roată",
+    "rack": "rastel"
+  },
+  "reports": {
+    "ok": "✅ Funcționează",
+    "broken": "🛠️ Stricat sau închis",
+    "gone": "❓ Nu mai există"
+  },
+  "bad": [
+    "broken",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "park",
+      "tag": "amenity",
+      "value": "bicycle_parking",
+      "label": "🅿️ Parcare"
+    },
+    {
+      "id": "fix",
+      "tag": "amenity",
+      "value": "bicycle_repair_station",
+      "label": "🔧 Stand de reparații"
+    },
+    {
+      "id": "rent",
+      "tag": "amenity",
+      "value": "bicycle_rental",
+      "label": "🚲 Închiriere"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "bike parking, repair and rental",
+      "singular": "Bike point",
+      "fields": {
+        "amenity": "Type",
+        "shop": "Type",
+        "bicycle_parking": "Parking style",
+        "capacity": "Capacity",
+        "covered": "Covered",
+        "fee": "Fee",
+        "service:bicycle:repair": "Repairs",
+        "service:bicycle:pump": "Pump",
+        "opening_hours": "Hours",
+        "phone": "Phone",
+        "operator": "Operator"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "limited": "limited",
+        "bicycle_parking": "bike parking",
+        "bicycle_repair_station": "self-service repair stand",
+        "bicycle_rental": "bike rental",
+        "bicycle": "bike shop",
+        "stands": "stands",
+        "wall_loops": "wheel benders",
+        "rack": "rack"
+      },
+      "reports": {
+        "ok": "✅ Works",
+        "broken": "🛠️ Broken or closed",
+        "gone": "❓ Gone"
+      },
+      "filters": {
+        "park": "🅿️ Parking",
+        "fix": "🔧 Repair stand",
+        "rent": "🚲 Rental"
+      }
+    },
+    "hu": {
+      "tagline": "kerékpártárolás, javítás és bérlés",
+      "singular": "Kerékpáros pont",
+      "fields": {
+        "amenity": "Típus",
+        "shop": "Típus",
+        "bicycle_parking": "Tároló fajtája",
+        "capacity": "Férőhely",
+        "covered": "Fedett",
+        "fee": "Fizetős",
+        "service:bicycle:repair": "Javítás",
+        "service:bicycle:pump": "Pumpa",
+        "opening_hours": "Nyitvatartás",
+        "phone": "Telefon",
+        "operator": "Üzemeltető"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "limited": "részben",
+        "bicycle_parking": "kerékpártároló",
+        "bicycle_repair_station": "önkiszolgáló szervizállvány",
+        "bicycle_rental": "kerékpárkölcsönző",
+        "bicycle": "kerékpárbolt",
+        "stands": "állványok",
+        "wall_loops": "kerékbeállító",
+        "rack": "tároló"
+      },
+      "reports": {
+        "ok": "✅ Működik",
+        "broken": "🛠️ Rossz vagy zárva",
+        "gone": "❓ Megszűnt"
+      },
+      "filters": {
+        "park": "🅿️ Tároló",
+        "fix": "🔧 Szervizállvány",
+        "rent": "🚲 Kölcsönzés"
+      }
+    },
+    "de": {
+      "tagline": "Fahrradparken, Reparatur und Verleih",
+      "singular": "Fahrradpunkt",
+      "fields": {
+        "amenity": "Art",
+        "shop": "Art",
+        "bicycle_parking": "Anlagentyp",
+        "capacity": "Plätze",
+        "covered": "Überdacht",
+        "fee": "Gebührenpflichtig",
+        "service:bicycle:repair": "Reparatur",
+        "service:bicycle:pump": "Luftpumpe",
+        "opening_hours": "Öffnungszeiten",
+        "phone": "Telefon",
+        "operator": "Betreiber"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "limited": "eingeschränkt",
+        "bicycle_parking": "Fahrradabstellplatz",
+        "bicycle_repair_station": "Reparaturstation zur Selbsthilfe",
+        "bicycle_rental": "Fahrradverleih",
+        "bicycle": "Fahrradgeschäft",
+        "stands": "Bügel",
+        "wall_loops": "Vorderradhalter",
+        "rack": "Ständer"
+      },
+      "reports": {
+        "ok": "✅ Funktioniert",
+        "broken": "🛠️ Defekt oder geschlossen",
+        "gone": "❓ Nicht mehr da"
+      },
+      "filters": {
+        "park": "🅿️ Parken",
+        "fix": "🔧 Reparaturstation",
+        "rent": "🚲 Verleih"
+      }
+    },
+    "fr": {
+      "tagline": "stationnement, réparation et location de vélos",
+      "singular": "Point vélo",
+      "fields": {
+        "amenity": "Type",
+        "shop": "Type",
+        "bicycle_parking": "Type d’arceau",
+        "capacity": "Places",
+        "covered": "Couvert",
+        "fee": "Payant",
+        "service:bicycle:repair": "Réparation",
+        "service:bicycle:pump": "Pompe",
+        "opening_hours": "Horaires",
+        "phone": "Téléphone",
+        "operator": "Exploitant"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "limited": "partiel",
+        "bicycle_parking": "stationnement vélo",
+        "bicycle_repair_station": "station de réparation libre-service",
+        "bicycle_rental": "location de vélos",
+        "bicycle": "magasin de vélos",
+        "stands": "arceaux",
+        "wall_loops": "pince-roue",
+        "rack": "râtelier"
+      },
+      "reports": {
+        "ok": "✅ Fonctionne",
+        "broken": "🛠️ Cassé ou fermé",
+        "gone": "❓ N’existe plus"
+      },
+      "filters": {
+        "park": "🅿️ Stationnement",
+        "fix": "🔧 Station de réparation",
+        "rent": "🚲 Location"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde las bicicleta?",
+      "lead": "Parcări, standuri de reparații, închirieri și magazine de biciclete din România, din OpenStreetMap.",
+      "cards": [
+        [
+          "🔧",
+          "O pană pe drum",
+          "Caută un stand self-service sau un magazin de biciclete apropiat."
+        ],
+        [
+          "🅿️",
+          "Un loc de legat",
+          "Vezi rastelurile marcate și, unde se știe, dacă sunt acoperite."
+        ]
+      ],
+      "faq": [
+        [
+          "Arată câte biciclete sunt libere la închiriere?",
+          "Nu. Verifică la operatorul serviciului."
+        ],
+        [
+          "Pot să-mi las bicicleta în siguranță?",
+          "Harta nu garantează asta. Folosește un antifurt bun."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where do I leave my bike?",
+      "lead": "Bike parking, repair stands, rentals and bike shops in Romania, from OpenStreetMap.",
+      "cards": [
+        [
+          "🔧",
+          "Flat on the road",
+          "Find a self-service stand or a bike shop nearby."
+        ],
+        [
+          "🅿️",
+          "Somewhere to lock it",
+          "See tagged racks and, where known, whether they are covered."
+        ]
+      ],
+      "faq": [
+        [
+          "Does it show how many rental bikes are free?",
+          "No. Check with the service operator."
+        ],
+        [
+          "Is my bike safe there?",
+          "The map cannot promise that. Use a good lock."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol hagyjam a biciklit?",
+      "lead": "Romániai kerékpártárolók, szervizállványok, kölcsönzők és boltok az OpenStreetMapből.",
+      "cards": [
+        [
+          "🔧",
+          "Defekt útközben",
+          "Keress közeli önkiszolgáló állványt vagy kerékpárboltot."
+        ],
+        [
+          "🅿️",
+          "Ahová lekötheted",
+          "A jelölt tárolók, és ahol ismert, hogy fedettek-e."
+        ]
+      ],
+      "faq": [
+        [
+          "Mutatja a szabad bérbringák számát?",
+          "Nem. Kérdezd a szolgáltatót."
+        ],
+        [
+          "Biztonságban lesz ott a bicikli?",
+          "Ezt a térkép nem garantálja. Használj jó lakatot."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wohin mit dem Rad?",
+      "lead": "Fahrradparkplätze, Reparaturstationen, Verleih und Läden in Rumänien laut OpenStreetMap.",
+      "cards": [
+        [
+          "🔧",
+          "Panne unterwegs",
+          "Station zur Selbsthilfe oder Fahrradladen in der Nähe finden."
+        ],
+        [
+          "🅿️",
+          "Zum Anschließen",
+          "Erfasste Ständer und, soweit bekannt, ob sie überdacht sind."
+        ]
+      ],
+      "faq": [
+        [
+          "Zeigt es freie Leihräder?",
+          "Nein. Bitte beim Anbieter nachsehen."
+        ],
+        [
+          "Steht das Rad dort sicher?",
+          "Das kann die Karte nicht versprechen. Nimm ein gutes Schloss."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où laisser mon vélo ?",
+      "lead": "Stationnements, stations de réparation, locations et magasins de vélos en Roumanie, d’après OpenStreetMap.",
+      "cards": [
+        [
+          "🔧",
+          "Crevaison en route",
+          "Trouvez une station libre-service ou un magasin proche."
+        ],
+        [
+          "🅿️",
+          "Où l’attacher",
+          "Les arceaux cartographiés et, si on le sait, s’ils sont couverts."
+        ]
+      ],
+      "faq": [
+        [
+          "Voit-on les vélos de location disponibles ?",
+          "Non. Consultez l’opérateur."
+        ],
+        [
+          "Mon vélo y est-il en sécurité ?",
+          "La carte ne le garantit pas. Utilisez un bon antivol."
+        ]
+      ]
+    }
+  }
+}
