@@ -1,0 +1,65 @@
+{
+ "tagline": "biciklètenqo parkìng, laććharipen thaj kiria",
+ "singular": "Biciklètaqo than",
+ "fields": {
+  "amenity": "Tipo",
+  "shop": "Tipo",
+  "bicycle_parking": "Sar phandel pes",
+  "capacity": "Thana",
+  "covered": "Ućhardo",
+  "fee": "Pokinimos",
+  "service:bicycle:repair": "Laććharipen",
+  "service:bicycle:pump": "Pùmpa",
+  "opening_hours": "Programo",
+  "phone": "Telefono",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Kerel buti",
+  "broken": "🛠️ Phaglo vaj phandlo",
+  "gone": "❓ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj te mukhav mi biciklèta?",
+  "lead": "Parkìng, laććharimasqe thana, kiria thaj biciklètenqe magazìnur ande Rumùnia, andar OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Phagli rota po drom",
+    "Arakh paśe jekh than kaj korkorro laććhares vaj jekh magazìno."
+   ],
+   [
+    "🅿️",
+    "Than te phandes la",
+    "Dikh e markome thana thaj, kaj ʒanel pes, te si ućharde."
+   ]
+  ],
+  "faq": [
+   [
+    "Sikavel kozom biciklètur si slobode vaś kiria?",
+    "Na. Puć o operatori."
+   ],
+   [
+    "Mi biciklèta si othe bi darako?",
+    "I harta naśti phenel kodo. Labăr laććhi klidin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "limited": "xari",
+  "bicycle_parking": "biciklètenqo parkìng",
+  "bicycle_repair_station": "korkorro-laććharimasqo than",
+  "bicycle_rental": "biciklètenqi kiria",
+  "bicycle": "biciklètenqo magazìno",
+  "stands": "ràfte",
+  "wall_loops": "rotaqe ikerde",
+  "rack": "ràfto"
+ },
+ "filters": {
+  "park": "🅿️ Parkìng",
+  "fix": "🔧 Laććharipen",
+  "rent": "🚲 Kiria"
+ }
+}

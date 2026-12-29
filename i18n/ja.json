@@ -1,0 +1,65 @@
+{
+ "tagline": "駐輪場、自転車修理、レンタル",
+ "singular": "自転車スポット",
+ "fields": {
+  "amenity": "種類",
+  "shop": "種類",
+  "bicycle_parking": "駐輪方式",
+  "capacity": "台数",
+  "covered": "屋根あり",
+  "fee": "有料",
+  "service:bicycle:repair": "修理",
+  "service:bicycle:pump": "空気入れ",
+  "opening_hours": "利用時間",
+  "phone": "電話",
+  "operator": "運営者"
+ },
+ "reports": {
+  "ok": "✅ 使える",
+  "broken": "🛠️ 故障・閉鎖",
+  "gone": "❓ なくなった"
+ },
+ "landing": {
+  "headline": "自転車はどこに停める？",
+  "lead": "OpenStreetMapに登録されたルーマニアの駐輪場、修理スタンド、レンタル、自転車店。",
+  "cards": [
+   [
+    "🔧",
+    "出先でパンク",
+    "近くのセルフ修理スタンドや自転車店を探せます。"
+   ],
+   [
+    "🅿️",
+    "鍵をかける場所",
+    "登録された駐輪ラックと、分かる場合は屋根の有無を確認できます。"
+   ]
+  ],
+  "faq": [
+   [
+    "レンタル自転車の空き台数は分かりますか？",
+    "いいえ。サービスの運営会社にご確認ください。"
+   ],
+   [
+    "そこに停めて安全ですか？",
+    "地図では保証できません。丈夫な鍵を使ってください。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "はい",
+  "no": "いいえ",
+  "limited": "一部",
+  "bicycle_parking": "駐輪場",
+  "bicycle_repair_station": "セルフ修理スタンド",
+  "bicycle_rental": "レンタサイクル",
+  "bicycle": "自転車店",
+  "stands": "スタンド",
+  "wall_loops": "前輪差し込み式",
+  "rack": "ラック"
+ },
+ "filters": {
+  "park": "🅿️ 駐輪場",
+  "fix": "🔧 修理スタンド",
+  "rent": "🚲 レンタル"
+ }
+}

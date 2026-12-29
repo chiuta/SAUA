@@ -1,0 +1,65 @@
+{
+ "tagline": "parkingi, naprawa i wypożyczalnie rowerów",
+ "singular": "Punkt rowerowy",
+ "fields": {
+  "amenity": "Typ",
+  "shop": "Typ",
+  "bicycle_parking": "Rodzaj stojaków",
+  "capacity": "Pojemność",
+  "covered": "Zadaszone",
+  "fee": "Opłata",
+  "service:bicycle:repair": "Naprawy",
+  "service:bicycle:pump": "Pompka",
+  "opening_hours": "Godziny",
+  "phone": "Telefon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Działa",
+  "broken": "🛠️ Zepsute lub zamknięte",
+  "gone": "❓ Zniknęło"
+ },
+ "landing": {
+  "headline": "Gdzie zostawić rower?",
+  "lead": "Parkingi rowerowe, stacje naprawy, wypożyczalnie i sklepy rowerowe w Rumunii, z OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Guma po drodze",
+    "Znajdź w pobliżu samoobsługową stację naprawy lub sklep rowerowy."
+   ],
+   [
+    "🅿️",
+    "Gdzie przypiąć",
+    "Zobacz oznaczone stojaki i, jeśli wiadomo, czy są zadaszone."
+   ]
+  ],
+  "faq": [
+   [
+    "Czy pokazuje, ile rowerów można wypożyczyć?",
+    "Nie. Sprawdź u operatora usługi."
+   ],
+   [
+    "Czy rower będzie tam bezpieczny?",
+    "Mapa nie może tego obiecać. Użyj dobrego zapięcia."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "limited": "częściowo",
+  "bicycle_parking": "parking rowerowy",
+  "bicycle_repair_station": "samoobsługowa stacja naprawy",
+  "bicycle_rental": "wypożyczalnia rowerów",
+  "bicycle": "sklep rowerowy",
+  "stands": "stojaki",
+  "wall_loops": "uchwyty na koło",
+  "rack": "stojak"
+ },
+ "filters": {
+  "park": "🅿️ Parking",
+  "fix": "🔧 Stacja naprawy",
+  "rent": "🚲 Wypożyczalnia"
+ }
+}

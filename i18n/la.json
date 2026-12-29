@@ -1,0 +1,65 @@
+{
+ "tagline": "birotarum statio, refectio et conductio",
+ "singular": "Punctum birotarium",
+ "fields": {
+  "amenity": "Genus",
+  "shop": "Genus",
+  "bicycle_parking": "Modus stationis",
+  "capacity": "Capacitas",
+  "covered": "Tectum",
+  "fee": "Pretium",
+  "service:bicycle:repair": "Refectiones",
+  "service:bicycle:pump": "Antlia",
+  "opening_hours": "Horae",
+  "phone": "Telephonum",
+  "operator": "Curator"
+ },
+ "reports": {
+  "ok": "✅ Operatur",
+  "broken": "🛠️ Fractum aut clausum",
+  "gone": "❓ Sublatum"
+ },
+ "landing": {
+  "headline": "Ubi birotam relinquam?",
+  "lead": "Stationes birotarum, fulcra refectionis, conductiones et tabernae birotariae in Romania, ex OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Rota perforata in via",
+    "Fulcrum ad se reficiendum aut tabernam birotariam propinquam inveni."
+   ],
+   [
+    "🅿️",
+    "Ubi birotam alliges",
+    "Vide fulcra notata et, ubi scitur, num tecta sint."
+   ]
+  ],
+  "faq": [
+   [
+    "Ostenditne quot birotae conducendae liberae sint?",
+    "Minime. Apud curatorem ministerii inspice."
+   ],
+   [
+    "Estne birota mea ibi tuta?",
+    "Tabula id promittere non potest. Bona sera utere."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "limited": "ex parte",
+  "bicycle_parking": "statio birotarum",
+  "bicycle_repair_station": "fulcrum refectionis",
+  "bicycle_rental": "conductio birotarum",
+  "bicycle": "taberna birotaria",
+  "stands": "fulcra",
+  "wall_loops": "ansae rotarum",
+  "rack": "crates"
+ },
+ "filters": {
+  "park": "🅿️ Statio",
+  "fix": "🔧 Refectio",
+  "rent": "🚲 Conductio"
+ }
+}

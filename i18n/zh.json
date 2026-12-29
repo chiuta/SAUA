@@ -1,0 +1,65 @@
+{
+ "tagline": "自行车停放、维修和租赁",
+ "singular": "自行车服务点",
+ "fields": {
+  "amenity": "类型",
+  "shop": "类型",
+  "bicycle_parking": "停车架样式",
+  "capacity": "容量",
+  "covered": "有遮挡",
+  "fee": "收费",
+  "service:bicycle:repair": "维修",
+  "service:bicycle:pump": "打气筒",
+  "opening_hours": "开放时间",
+  "phone": "电话",
+  "operator": "运营方"
+ },
+ "reports": {
+  "ok": "✅ 正常",
+  "broken": "🛠️ 损坏或关闭",
+  "gone": "❓ 没了"
+ },
+ "landing": {
+  "headline": "自行车停哪儿？",
+  "lead": "来自 OpenStreetMap 的罗马尼亚自行车停放点、维修架、租车点和车行。",
+  "cards": [
+   [
+    "🔧",
+    "路上爆胎",
+    "找附近的自助维修架或车行。"
+   ],
+   [
+    "🅿️",
+    "找个地方锁车",
+    "查看已标注的停车架，以及是否有遮挡（如已知）。"
+   ]
+  ],
+  "faq": [
+   [
+    "显示可租车辆数量吗？",
+    "不显示。请向服务运营方查询。"
+   ],
+   [
+    "车停那里安全吗？",
+    "地图无法保证。请用结实的车锁。"
+   ]
+  ]
+ },
+ "values": {
+  "yes": "是",
+  "no": "否",
+  "limited": "部分",
+  "bicycle_parking": "自行车停放点",
+  "bicycle_repair_station": "自助维修架",
+  "bicycle_rental": "自行车租赁",
+  "bicycle": "自行车行",
+  "stands": "停车支架",
+  "wall_loops": "车轮卡槽",
+  "rack": "停车架"
+ },
+ "filters": {
+  "park": "🅿️ 停放",
+  "fix": "🔧 维修架",
+  "rent": "🚲 租赁"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "tagline": "bisiklet parkı, tamiri ve kiralama",
+ "singular": "Bisiklet noktası",
+ "fields": {
+  "amenity": "Tür",
+  "shop": "Tür",
+  "bicycle_parking": "Park düzeni",
+  "capacity": "Kapasite",
+  "covered": "Üstü kapalı",
+  "fee": "Ücret",
+  "service:bicycle:repair": "Tamir",
+  "service:bicycle:pump": "Pompa",
+  "opening_hours": "Saatler",
+  "phone": "Telefon",
+  "operator": "İşletmeci"
+ },
+ "reports": {
+  "ok": "✅ Çalışıyor",
+  "broken": "🛠️ Bozuk ya da kapalı",
+  "gone": "❓ Artık yok"
+ },
+ "landing": {
+  "headline": "Bisikletimi nereye bırakayım?",
+  "lead": "OpenStreetMap'ten Romanya'daki bisiklet parkları, tamir istasyonları, kiralama noktaları ve bisikletçiler.",
+  "cards": [
+   [
+    "🔧",
+    "Yolda lastik patladı",
+    "Yakındaki bir self servis istasyonu ya da bisikletçi bul."
+   ],
+   [
+    "🅿️",
+    "Kilitleyecek bir yer",
+    "Etiketlenmiş park demirlerini ve biliniyorsa üstlerinin kapalı olup olmadığını gör."
+   ]
+  ],
+  "faq": [
+   [
+    "Kaç kiralık bisikletin boş olduğunu gösterir mi?",
+    "Hayır. Hizmet işletmecisine bak."
+   ],
+   [
+    "Bisikletim orada güvende mi?",
+    "Harita bunu garanti edemez. Sağlam bir kilit kullan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "limited": "kısıtlı",
+  "bicycle_parking": "bisiklet parkı",
+  "bicycle_repair_station": "self servis tamir istasyonu",
+  "bicycle_rental": "bisiklet kiralama",
+  "bicycle": "bisikletçi",
+  "stands": "park demirleri",
+  "wall_loops": "tekerlek yuvaları",
+  "rack": "park askısı"
+ },
+ "filters": {
+  "park": "🅿️ Park",
+  "fix": "🔧 Tamir istasyonu",
+  "rent": "🚲 Kiralama"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "tagline": "parcheggi, riparazioni e noleggio bici",
+ "singular": "Punto bici",
+ "fields": {
+  "amenity": "Tipo",
+  "shop": "Tipo",
+  "bicycle_parking": "Tipo di rastrelliera",
+  "capacity": "Capienza",
+  "covered": "Coperto",
+  "fee": "A pagamento",
+  "service:bicycle:repair": "Riparazioni",
+  "service:bicycle:pump": "Pompa",
+  "opening_hours": "Orari",
+  "phone": "Telefono",
+  "operator": "Gestore"
+ },
+ "reports": {
+  "ok": "✅ Funziona",
+  "broken": "🛠️ Guasto o chiuso",
+  "gone": "❓ Sparito"
+ },
+ "landing": {
+  "headline": "Dove lascio la bici?",
+  "lead": "Parcheggi per bici, colonnine di riparazione, noleggi e negozi di bici in Romania, da OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Gomma a terra",
+    "Trova nei dintorni una colonnina self-service o un negozio di bici."
+   ],
+   [
+    "🅿️",
+    "Un posto dove legarla",
+    "Guarda le rastrelliere mappate e, dove si sa, se sono coperte."
+   ]
+  ],
+  "faq": [
+   [
+    "Mostra quante bici a noleggio sono libere?",
+    "No. Chiedi al gestore del servizio."
+   ],
+   [
+    "Lì la mia bici è al sicuro?",
+    "La mappa non può garantirlo. Usa un buon lucchetto."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "limited": "parziale",
+  "bicycle_parking": "parcheggio bici",
+  "bicycle_repair_station": "colonnina di riparazione self-service",
+  "bicycle_rental": "noleggio bici",
+  "bicycle": "negozio di bici",
+  "stands": "archetti",
+  "wall_loops": "fermaruota",
+  "rack": "rastrelliera"
+ },
+ "filters": {
+  "park": "🅿️ Parcheggio",
+  "fix": "🔧 Riparazione",
+  "rent": "🚲 Noleggio"
+ }
+}

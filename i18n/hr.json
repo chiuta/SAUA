@@ -1,0 +1,65 @@
+{
+ "tagline": "parkiranje, popravak i najam bicikala",
+ "singular": "Biciklistička točka",
+ "fields": {
+  "amenity": "Vrsta",
+  "shop": "Vrsta",
+  "bicycle_parking": "Vrsta stalka",
+  "capacity": "Kapacitet",
+  "covered": "Natkriveno",
+  "fee": "Naplata",
+  "service:bicycle:repair": "Popravci",
+  "service:bicycle:pump": "Pumpa",
+  "opening_hours": "Radno vrijeme",
+  "phone": "Telefon",
+  "operator": "Upravitelj"
+ },
+ "reports": {
+  "ok": "✅ Radi",
+  "broken": "🛠️ Pokvareno ili zatvoreno",
+  "gone": "❓ Više ne postoji"
+ },
+ "landing": {
+  "headline": "Gdje da ostavim bicikl?",
+  "lead": "Parkirališta za bicikle, stanice za popravak, najam i trgovine biciklima u Rumunjskoj, iz OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Probušena guma na putu",
+    "Pronađi samoposlužnu stanicu ili trgovinu biciklima u blizini."
+   ],
+   [
+    "🅿️",
+    "Gdje ga zaključati",
+    "Pogledaj označene stalke i, gdje je poznato, jesu li natkriveni."
+   ]
+  ],
+  "faq": [
+   [
+    "Prikazuje li koliko je bicikala za najam slobodno?",
+    "Ne. Provjeri kod pružatelja usluge."
+   ],
+   [
+    "Je li moj bicikl ondje siguran?",
+    "Karta to ne može jamčiti. Koristi dobar lokot."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "djelomično",
+  "bicycle_parking": "parking za bicikle",
+  "bicycle_repair_station": "samoposlužna stanica za popravak",
+  "bicycle_rental": "najam bicikala",
+  "bicycle": "trgovina biciklima",
+  "stands": "stalci",
+  "wall_loops": "držači za kotač",
+  "rack": "stalak"
+ },
+ "filters": {
+  "park": "🅿️ Parking",
+  "fix": "🔧 Popravak",
+  "rent": "🚲 Najam"
+ }
+}

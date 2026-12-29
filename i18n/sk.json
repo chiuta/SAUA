@@ -1,0 +1,65 @@
+{
+ "tagline": "parkovanie, servis a požičovne bicyklov",
+ "singular": "Miesto pre cyklistov",
+ "fields": {
+  "amenity": "Typ",
+  "shop": "Typ",
+  "bicycle_parking": "Druh stojana",
+  "capacity": "Počet miest",
+  "covered": "Zastrešené",
+  "fee": "Spoplatnené",
+  "service:bicycle:repair": "Opravy",
+  "service:bicycle:pump": "Pumpa",
+  "opening_hours": "Otváracie hodiny",
+  "phone": "Telefón",
+  "operator": "Prevádzkovateľ"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "broken": "🛠️ Pokazené alebo zatvorené",
+  "gone": "❓ Už neexistuje"
+ },
+ "landing": {
+  "headline": "Kde nechám bicykel?",
+  "lead": "Parkovanie pre bicykle, servisné stojany, požičovne a cyklopredajne v Rumunsku z OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Defekt na ceste",
+    "Nájdi v okolí samoobslužný stojan alebo cyklopredajňu."
+   ],
+   [
+    "🅿️",
+    "Kde ho zamknúť",
+    "Pozri si označené stojany a či sú zastrešené, ak je to známe."
+   ]
+  ],
+  "faq": [
+   [
+    "Ukazuje počet voľných požičiavaných bicyklov?",
+    "Nie. Over si to u prevádzkovateľa služby."
+   ],
+   [
+    "Bude tam môj bicykel v bezpečí?",
+    "To mapa nemôže sľúbiť. Používaj kvalitný zámok."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "limited": "obmedzene",
+  "bicycle_parking": "parkovisko pre bicykle",
+  "bicycle_repair_station": "samoobslužný servisný stojan",
+  "bicycle_rental": "požičovňa bicyklov",
+  "bicycle": "cyklopredajňa",
+  "stands": "stojany",
+  "wall_loops": "držiaky na koleso",
+  "rack": "stojan"
+ },
+ "filters": {
+  "park": "🅿️ Parkovanie",
+  "fix": "🔧 Servisný stojan",
+  "rent": "🚲 Požičovňa"
+ }
+}

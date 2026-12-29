@@ -1,0 +1,65 @@
+{
+ "tagline": "aparcamiento, reparación y alquiler de bicis",
+ "singular": "Punto ciclista",
+ "fields": {
+  "amenity": "Tipo",
+  "shop": "Tipo",
+  "bicycle_parking": "Tipo de aparcabicis",
+  "capacity": "Capacidad",
+  "covered": "Cubierto",
+  "fee": "De pago",
+  "service:bicycle:repair": "Reparaciones",
+  "service:bicycle:pump": "Bomba de aire",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "operator": "Gestor"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "🛠️ Roto o cerrado",
+  "gone": "❓ Ya no está"
+ },
+ "landing": {
+  "headline": "¿Dónde dejo la bici?",
+  "lead": "Aparcabicis, puestos de reparación, alquileres y tiendas de bicis de Rumanía, según OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Pinchazo en ruta",
+    "Encuentra cerca un puesto de autorreparación o una tienda de bicis."
+   ],
+   [
+    "🅿️",
+    "Un sitio donde atarla",
+    "Mira los aparcabicis marcados y, cuando se sabe, si están cubiertos."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Muestra cuántas bicis de alquiler quedan libres?",
+    "No. Consulta al operador del servicio."
+   ],
+   [
+    "¿Mi bici está segura allí?",
+    "El mapa no puede garantizarlo. Usa un buen candado."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitado",
+  "bicycle_parking": "aparcabicis",
+  "bicycle_repair_station": "puesto de autorreparación",
+  "bicycle_rental": "alquiler de bicis",
+  "bicycle": "tienda de bicis",
+  "stands": "soportes en U",
+  "wall_loops": "soportes de rueda",
+  "rack": "rack"
+ },
+ "filters": {
+  "park": "🅿️ Aparcabicis",
+  "fix": "🔧 Reparación",
+  "rent": "🚲 Alquiler"
+ }
+}

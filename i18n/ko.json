@@ -1,0 +1,65 @@
+{
+ "tagline": "자전거 주차, 수리, 대여",
+ "singular": "자전거 지점",
+ "fields": {
+  "amenity": "유형",
+  "shop": "유형",
+  "bicycle_parking": "거치 방식",
+  "capacity": "수용 대수",
+  "covered": "지붕",
+  "fee": "유료",
+  "service:bicycle:repair": "수리",
+  "service:bicycle:pump": "펌프",
+  "opening_hours": "이용 시간",
+  "phone": "전화",
+  "operator": "운영 주체"
+ },
+ "reports": {
+  "ok": "✅ 정상",
+  "broken": "🛠️ 고장 또는 닫힘",
+  "gone": "❓ 없어짐"
+ },
+ "landing": {
+  "headline": "자전거는 어디에 둘까요?",
+  "lead": "OpenStreetMap에 있는 루마니아의 자전거 주차장, 수리대, 대여소, 자전거 가게예요.",
+  "cards": [
+   [
+    "🔧",
+    "길에서 펑크가 났다면",
+    "근처의 셀프 수리대나 자전거 가게를 찾아보세요."
+   ],
+   [
+    "🅿️",
+    "묶어 둘 곳",
+    "표시된 거치대를 보고, 알려진 경우 지붕이 있는지 확인하세요."
+   ]
+  ],
+  "faq": [
+   [
+    "대여 자전거가 몇 대 남았는지 보이나요?",
+    "아니요. 서비스 운영사에 확인하세요."
+   ],
+   [
+    "거기에 세워 두면 안전한가요?",
+    "지도는 보장할 수 없어요. 튼튼한 자물쇠를 쓰세요."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "예",
+  "no": "아니요",
+  "limited": "제한적",
+  "bicycle_parking": "자전거 주차장",
+  "bicycle_repair_station": "셀프 수리대",
+  "bicycle_rental": "자전거 대여",
+  "bicycle": "자전거 가게",
+  "stands": "스탠드",
+  "wall_loops": "바퀴 거치식",
+  "rack": "거치대"
+ },
+ "filters": {
+  "park": "🅿️ 주차",
+  "fix": "🔧 수리대",
+  "rent": "🚲 대여"
+ }
+}

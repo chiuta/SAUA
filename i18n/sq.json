@@ -1,0 +1,65 @@
+{
+ "tagline": "parkim, riparim dhe qira biçikletash",
+ "singular": "Pikë për biçikleta",
+ "fields": {
+  "amenity": "Lloji",
+  "shop": "Lloji",
+  "bicycle_parking": "Lloji i parkimit",
+  "capacity": "Kapaciteti",
+  "covered": "I mbuluar",
+  "fee": "Me pagesë",
+  "service:bicycle:repair": "Riparime",
+  "service:bicycle:pump": "Pompë",
+  "opening_hours": "Orari",
+  "phone": "Telefoni",
+  "operator": "Operatori"
+ },
+ "reports": {
+  "ok": "✅ Punon",
+  "broken": "🛠️ Prishur ose mbyllur",
+  "gone": "❓ S'ekziston më"
+ },
+ "landing": {
+  "headline": "Ku ta lë biçikletën?",
+  "lead": "Parkime, stenda riparimi, qira dhe dyqane biçikletash në Rumani, nga OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Gomë e shpuar rrugës",
+    "Gjej afër një stendë vetëshërbimi ose një dyqan biçikletash."
+   ],
+   [
+    "🅿️",
+    "Ku ta lidhësh",
+    "Shiko mbajtëset e shënuara dhe, kur dihet, nëse janë të mbuluara."
+   ]
+  ],
+  "faq": [
+   [
+    "A tregon sa biçikleta me qira janë të lira?",
+    "Jo. Pyet operatorin e shërbimit."
+   ],
+   [
+    "A është e sigurt biçikleta ime aty?",
+    "Harta nuk mund ta premtojë. Përdor një bllokues të mirë."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "limited": "e kufizuar",
+  "bicycle_parking": "parkim biçikletash",
+  "bicycle_repair_station": "stendë riparimi vetëshërbimi",
+  "bicycle_rental": "qira biçikletash",
+  "bicycle": "dyqan biçikletash",
+  "stands": "mbajtëse",
+  "wall_loops": "mbajtëse rrote",
+  "rack": "raft"
+ },
+ "filters": {
+  "park": "🅿️ Parkim",
+  "fix": "🔧 Stendë riparimi",
+  "rent": "🚲 Me qira"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "tagline": "velosiped parkı, tamiri ve kirası",
+ "singular": "Velosiped noqtası",
+ "fields": {
+  "amenity": "Çeşit",
+  "shop": "Çeşit",
+  "bicycle_parking": "Park çeşiti",
+  "capacity": "Sığımı",
+  "covered": "Üstü qapalı",
+  "fee": "Tölevli",
+  "service:bicycle:repair": "Tamir",
+  "service:bicycle:pump": "Nasos",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "operator": "İşletici"
+ },
+ "reports": {
+  "ok": "✅ Çalışa",
+  "broken": "🛠️ Bozuq yaki qapalı",
+  "gone": "❓ Artıq yoq"
+ },
+ "landing": {
+  "headline": "Velosipedimni qayda qaldırayım?",
+  "lead": "Romaniyada velosiped parkları, tamir direkleri, kira noqtaları ve velosiped dükânları, OpenStreetMap'ten.",
+  "cards": [
+   [
+    "🔧",
+    "Yolda teker patladı",
+    "Yaqında öz-özüne tamir diregini yaki velosiped dükânını tap."
+   ],
+   [
+    "🅿️",
+    "Bağlap qoymağa yer",
+    "Belgilengen dayanaqlarnı ve, belli olsa, üstü qapalı olğanını kör."
+   ]
+  ],
+  "faq": [
+   [
+    "Kiralıq boş velosiped sayısını kösteremi?",
+    "Yoq. Hizmet işleticisinden teşker."
+   ],
+   [
+    "Velosipedim anda havfsızmı?",
+    "Harita buña söz berip olamaz. Yahşı kilit qullan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "limited": "qısmen",
+  "bicycle_parking": "velosiped parkı",
+  "bicycle_repair_station": "öz-özüne tamir diregi",
+  "bicycle_rental": "velosiped kirası",
+  "bicycle": "velosiped dükânı",
+  "stands": "dayanaqlar",
+  "wall_loops": "teker tutqıçları",
+  "rack": "raf"
+ },
+ "filters": {
+  "park": "🅿️ Park yeri",
+  "fix": "🔧 Tamir diregi",
+  "rent": "🚲 Kira"
+ }
+}

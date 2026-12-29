@@ -1,0 +1,65 @@
+{
+ "tagline": "estacionar, reparar e alugar bicicletas",
+ "singular": "Ponto para bicicletas",
+ "fields": {
+  "amenity": "Tipo",
+  "shop": "Tipo",
+  "bicycle_parking": "Tipo de suporte",
+  "capacity": "Capacidade",
+  "covered": "Coberto",
+  "fee": "Pago",
+  "service:bicycle:repair": "Reparações",
+  "service:bicycle:pump": "Bomba",
+  "opening_hours": "Horário",
+  "phone": "Telefone",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "🛠️ Avariado ou fechado",
+  "gone": "❓ Já não existe"
+ },
+ "landing": {
+  "headline": "Onde deixo a bicicleta?",
+  "lead": "Estacionamentos para bicicletas, estações de reparação, alugueres e lojas de bicicletas na Roménia, do OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Furo na estrada",
+    "Encontra por perto uma estação self-service ou uma loja de bicicletas."
+   ],
+   [
+    "🅿️",
+    "Um sítio para prender",
+    "Vê os suportes marcados e, quando se sabe, se são cobertos."
+   ]
+  ],
+  "faq": [
+   [
+    "Mostra quantas bicicletas de aluguer estão livres?",
+    "Não. Confirma com o operador do serviço."
+   ],
+   [
+    "A minha bicicleta fica segura lá?",
+    "O mapa não o pode prometer. Usa um bom cadeado."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "limited": "limitado",
+  "bicycle_parking": "estacionamento de bicicletas",
+  "bicycle_repair_station": "estação de reparação self-service",
+  "bicycle_rental": "aluguer de bicicletas",
+  "bicycle": "loja de bicicletas",
+  "stands": "suportes em arco",
+  "wall_loops": "suportes de roda",
+  "rack": "bicicletário"
+ },
+ "filters": {
+  "park": "🅿️ Estacionar",
+  "fix": "🔧 Reparação",
+  "rent": "🚲 Aluguer"
+ }
+}

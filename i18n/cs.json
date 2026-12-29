@@ -1,0 +1,65 @@
+{
+ "tagline": "parkování, opravy a půjčovny kol",
+ "singular": "Místo pro cyklisty",
+ "fields": {
+  "amenity": "Typ",
+  "shop": "Typ",
+  "bicycle_parking": "Typ stojanu",
+  "capacity": "Kapacita",
+  "covered": "Zastřešení",
+  "fee": "Poplatek",
+  "service:bicycle:repair": "Opravy",
+  "service:bicycle:pump": "Pumpa",
+  "opening_hours": "Otevírací doba",
+  "phone": "Telefon",
+  "operator": "Provozovatel"
+ },
+ "reports": {
+  "ok": "✅ Funguje",
+  "broken": "🛠️ Rozbité nebo zavřené",
+  "gone": "❓ Zrušeno"
+ },
+ "landing": {
+  "headline": "Kde nechat kolo?",
+  "lead": "Parkování pro kola, servisní stojany, půjčovny a cykloprodejny v Rumunsku z OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Defekt na cestě",
+    "Najděte poblíž samoobslužný stojan nebo cykloprodejnu."
+   ],
+   [
+    "🅿️",
+    "Kde kolo zamknout",
+    "Uvidíte vyznačené stojany a, pokud je to známo, zda jsou zastřešené."
+   ]
+  ],
+  "faq": [
+   [
+    "Ukazuje, kolik sdílených kol je volných?",
+    "Ne. Zeptejte se provozovatele služby."
+   ],
+   [
+    "Bude tam moje kolo v bezpečí?",
+    "To mapa slíbit nemůže. Používejte dobrý zámek."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "limited": "omezeně",
+  "bicycle_parking": "parkování pro kola",
+  "bicycle_repair_station": "samoobslužný servisní stojan",
+  "bicycle_rental": "půjčovna kol",
+  "bicycle": "cykloprodejna",
+  "stands": "stojany",
+  "wall_loops": "držáky za kolo (ohýbají ráfky)",
+  "rack": "stojan"
+ },
+ "filters": {
+  "park": "🅿️ Parkování",
+  "fix": "🔧 Servis",
+  "rent": "🚲 Půjčovna"
+ }
+}

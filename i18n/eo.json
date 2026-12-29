@@ -1,0 +1,65 @@
+{
+ "tagline": "parkado, riparo kaj luo de bicikloj",
+ "singular": "Bicikla punkto",
+ "fields": {
+  "amenity": "Speco",
+  "shop": "Speco",
+  "bicycle_parking": "Speco de rako",
+  "capacity": "Kapacito",
+  "covered": "Kovrita",
+  "fee": "Pago",
+  "service:bicycle:repair": "Riparoj",
+  "service:bicycle:pump": "Pumpilo",
+  "opening_hours": "Horaro",
+  "phone": "Telefono",
+  "operator": "Funkciiganto"
+ },
+ "reports": {
+  "ok": "✅ Funkcias",
+  "broken": "🛠️ Difektita aŭ fermita",
+  "gone": "❓ Malaperis"
+ },
+ "landing": {
+  "headline": "Kie mi lasu mian biciklon?",
+  "lead": "Biciklaj parkejoj, riparstandoj, luejoj kaj biciklovendejoj en Rumanio, el OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Krevis pneŭo survoje",
+    "Trovu proksime memservan riparstandon aŭ biciklovendejon."
+   ],
+   [
+    "🅿️",
+    "Loko por ŝlosi ĝin",
+    "Vidu la markitajn rakojn kaj, kie konate, ĉu ili estas kovritaj."
+   ]
+  ],
+  "faq": [
+   [
+    "Ĉu ĝi montras, kiom da lueblaj bicikloj estas liberaj?",
+    "Ne. Kontrolu ĉe la funkciiganto de la servo."
+   ],
+   [
+    "Ĉu mia biciklo estas sekura tie?",
+    "La mapo ne povas tion promesi. Uzu bonan seruron."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "limited": "parte",
+  "bicycle_parking": "bicikla parkejo",
+  "bicycle_repair_station": "memserva riparstando",
+  "bicycle_rental": "luejo de bicikloj",
+  "bicycle": "biciklovendejo",
+  "stands": "apogiloj",
+  "wall_loops": "radingoj",
+  "rack": "rako"
+ },
+ "filters": {
+  "park": "🅿️ Parkejo",
+  "fix": "🔧 Riparstando",
+  "rent": "🚲 Luo"
+ }
+}
