@@ -1,0 +1,65 @@
+{
+ "tagline": "Vëlosparking, Reparatur a Locatioun",
+ "singular": "Vëlospunkt",
+ "fields": {
+  "amenity": "Typ",
+  "shop": "Typ",
+  "bicycle_parking": "Zort vu Parking",
+  "capacity": "Kapazitéit",
+  "covered": "Iwwerdaacht",
+  "fee": "Entrée",
+  "service:bicycle:repair": "Reparaturen",
+  "service:bicycle:pump": "Pompel",
+  "opening_hours": "Ëffnungszäiten",
+  "phone": "Telefon",
+  "operator": "Bedreiwer"
+ },
+ "reports": {
+  "ok": "✅ Funktionéiert",
+  "broken": "🛠️ Futti oder zou",
+  "gone": "❓ Fort"
+ },
+ "landing": {
+  "headline": "Wou loossen ech mäi Vëlo?",
+  "lead": "Vëlosparkingen, Reparaturstatiounen, Locatiounen a Vëlosbutteker a Rumänien, aus OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "E Plattfouss ënnerwee",
+    "Fannt eng Selbstbedéngungsstatioun oder e Vëlosbuttek an der Géigend."
+   ],
+   [
+    "🅿️",
+    "Eng Plaz fir en unzespären",
+    "Kuckt déi agedroe Vëlosstänneren an, wou bekannt, ob se iwwerdaacht sinn."
+   ]
+  ],
+  "faq": [
+   [
+    "Weist se, wéi vill Locatiounsvëloe fräi sinn?",
+    "Nee. Frot beim Bedreiwer vum Service no."
+   ],
+   [
+    "Ass mäi Vëlo do sécher?",
+    "D'Kaart kann dat net verspriechen. Benotzt e gutt Schlass."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "limited": "limitéiert",
+  "bicycle_parking": "Vëlosparking",
+  "bicycle_repair_station": "Selbstbedéngungs-Reparaturstatioun",
+  "bicycle_rental": "Vëloslocatioun",
+  "bicycle": "Vëlosbuttek",
+  "stands": "Stänneren",
+  "wall_loops": "Stänner, déi d'Rad verbéien",
+  "rack": "Bügel"
+ },
+ "filters": {
+  "park": "🅿️ Parking",
+  "fix": "🔧 Reparaturstatioun",
+  "rent": "🚲 Locatioun"
+ }
+}

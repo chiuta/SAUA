@@ -1,0 +1,65 @@
+{
+ "tagline": "velosiped turargohi, taʼmirlash va ijarasi",
+ "singular": "Velosiped nuqtasi",
+ "fields": {
+  "amenity": "Turi",
+  "shop": "Turi",
+  "bicycle_parking": "Turargoh turi",
+  "capacity": "Sigʻimi",
+  "covered": "Soyabonli",
+  "fee": "Toʻlov",
+  "service:bicycle:repair": "Taʼmirlash",
+  "service:bicycle:pump": "Nasos",
+  "opening_hours": "Ish vaqti",
+  "phone": "Telefon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Ishlaydi",
+  "broken": "🛠️ Buzilgan yoki yopiq",
+  "gone": "❓ Yoʻq boʻlgan"
+ },
+ "landing": {
+  "headline": "Velosipedimni qayerda qoldirsam boʻladi?",
+  "lead": "OpenStreetMapʼdan olingan Ruminiyadagi velosiped turargohlari, taʼmirlash ustunlari, ijara nuqtalari va velodoʻkonlar.",
+  "cards": [
+   [
+    "🔧",
+    "Yoʻlda shina teshildimi",
+    "Yaqin atrofdan oʻziga xizmat koʻrsatish ustuni yoki velodoʻkon toping."
+   ],
+   [
+    "🅿️",
+    "Qulflab qoʻyiladigan joy",
+    "Belgilangan turargoh ramalarini va maʼlum boʻlsa, usti yopiqligini koʻring."
+   ]
+  ],
+  "faq": [
+   [
+    "Boʻsh ijara velosipedlari soni koʻrsatiladimi?",
+    "Yoʻq. Xizmat operatoridan aniqlang."
+   ],
+   [
+    "Velosipedim u yerda xavfsizmi?",
+    "Xarita bunga vaʼda bera olmaydi. Yaxshi qulfdan foydalaning."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "limited": "cheklangan",
+  "bicycle_parking": "velosiped turargohi",
+  "bicycle_repair_station": "oʻziga xizmat koʻrsatish taʼmirlash ustuni",
+  "bicycle_rental": "velosiped ijarasi",
+  "bicycle": "velodoʻkon",
+  "stands": "ustunchalar",
+  "wall_loops": "gʻildirakni qisib turuvchi ushlagichlar",
+  "rack": "rama"
+ },
+ "filters": {
+  "park": "🅿️ Turargoh",
+  "fix": "🔧 Taʼmirlash ustuni",
+  "rent": "🚲 Ijara"
+ }
+}

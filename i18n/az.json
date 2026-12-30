@@ -1,0 +1,65 @@
+{
+ "tagline": "velosiped parkinqi, təmiri və icarəsi",
+ "singular": "Velosiped məntəqəsi",
+ "fields": {
+  "amenity": "Növ",
+  "shop": "Növ",
+  "bicycle_parking": "Parkinq tipi",
+  "capacity": "Tutum",
+  "covered": "Üstü örtülü",
+  "fee": "Ödəniş",
+  "service:bicycle:repair": "Təmir",
+  "service:bicycle:pump": "Nasos",
+  "opening_hours": "İş saatları",
+  "phone": "Telefon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ İşləyir",
+  "broken": "🛠️ Sınıqdır və ya bağlıdır",
+  "gone": "❓ Yoxdur"
+ },
+ "landing": {
+  "headline": "Velosipedimi harada qoyum?",
+  "lead": "OpenStreetMap-dən Rumıniyadakı velosiped parkinqləri, təmir dayaqları, icarə məntəqələri və velosiped mağazaları.",
+  "cards": [
+   [
+    "🔧",
+    "Yolda təkər boşaldı",
+    "Yaxınlıqda özünəxidmət dayağı və ya velosiped mağazası tapın."
+   ],
+   [
+    "🅿️",
+    "Bağlamaq üçün yer",
+    "Qeyd edilmiş dayaqları və məlum olduqda üstlərinin örtülü olub-olmadığını görün."
+   ]
+  ],
+  "faq": [
+   [
+    "Neçə icarə velosipedinin boş olduğunu göstərirmi?",
+    "Xeyr. Xidmət operatorundan yoxlayın."
+   ],
+   [
+    "Velosipedim orada təhlükəsizdirmi?",
+    "Xəritə buna söz verə bilməz. Yaxşı qıfıldan istifadə edin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "limited": "məhdud",
+  "bicycle_parking": "velosiped parkinqi",
+  "bicycle_repair_station": "özünəxidmət təmir dayağı",
+  "bicycle_rental": "velosiped icarəsi",
+  "bicycle": "velosiped mağazası",
+  "stands": "P-şəkilli dayaqlar",
+  "wall_loops": "təkəri əyən dayaqlar",
+  "rack": "velosiped rəfi"
+ },
+ "filters": {
+  "park": "🅿️ Parkinq",
+  "fix": "🔧 Təmir dayağı",
+  "rent": "🚲 İcarə"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "tagline": "aparcadoiro, reparación e aluguer de bicicletas",
+ "singular": "Punto ciclista",
+ "fields": {
+  "amenity": "Tipo",
+  "shop": "Tipo",
+  "bicycle_parking": "Tipo de aparcadoiro",
+  "capacity": "Capacidade",
+  "covered": "Cuberto",
+  "fee": "Entrada de pagamento",
+  "service:bicycle:repair": "Reparacións",
+  "service:bicycle:pump": "Bomba de aire",
+  "opening_hours": "Horario",
+  "phone": "Teléfono",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "🛠️ Avariado ou pechado",
+  "gone": "❓ Desaparecida"
+ },
+ "landing": {
+  "headline": "Onde deixo a bicicleta?",
+  "lead": "Aparcadoiros de bicicletas, postos de reparación, aluguer e tendas de bicicletas de Romanía, segundo OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Picada no camiño",
+    "Atopa preto un posto de autorreparación ou unha tenda de bicicletas."
+   ],
+   [
+    "🅿️",
+    "Un sitio onde atala",
+    "Mira os aparcadoiros etiquetados e, onde se sabe, se están cubertos."
+   ]
+  ],
+  "faq": [
+   [
+    "Amosa cantas bicicletas de aluguer quedan libres?",
+    "Non. Compróbao co operador do servizo."
+   ],
+   [
+    "Está segura alí a miña bicicleta?",
+    "O mapa non o pode prometer. Usa un bo cadeado."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "limited": "limitado",
+  "bicycle_parking": "aparcadoiro de bicicletas",
+  "bicycle_repair_station": "posto de autorreparación",
+  "bicycle_rental": "aluguer de bicicletas",
+  "bicycle": "tenda de bicicletas",
+  "stands": "soportes",
+  "wall_loops": "soportes que suxeitan só a roda",
+  "rack": "estrutura de aparcadoiro"
+ },
+ "filters": {
+  "park": "🅿️ Aparcadoiro",
+  "fix": "🔧 Posto de reparación",
+  "rent": "🚲 Aluguer"
+ }
+}

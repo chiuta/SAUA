@@ -1,0 +1,65 @@
+{
+ "tagline": "parkkirin, tamîr û kirêkirina bisîkletan",
+ "singular": "Xala bisîkletê",
+ "fields": {
+  "amenity": "Cure",
+  "shop": "Cure",
+  "bicycle_parking": "Şêwazê parkkirinê",
+  "capacity": "Kapasîte",
+  "covered": "Serî girtî",
+  "fee": "Heqê ketinê",
+  "service:bicycle:repair": "Tamîr",
+  "service:bicycle:pump": "Pompe",
+  "opening_hours": "Demjimêr",
+  "phone": "Telefon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Dixebite",
+  "broken": "🛠️ Xerabe an girtî",
+  "gone": "❓ Wenda bûye"
+ },
+ "landing": {
+  "headline": "Ez bisîkleta xwe li ku bihêlim?",
+  "lead": "Cihên parkkirina bisîkletan, sekûyên tamîrê, kirêkirin û dikanên bisîkletan li Romanyayê, ji OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Tekera teqiyayî li ser rê",
+    "Sekûyeke tamîrê ya xwe-xizmetî an dikaneke bisîkletan li nêzîk bibîne."
+   ],
+   [
+    "🅿️",
+    "Cihekî ji bo girêdanê",
+    "Refên nîşankirî bibîne û, li cihên naskirî, ka serîgirtî ne."
+   ]
+  ],
+  "faq": [
+   [
+    "Nîşan dide ka çend bisîkletên kirê vala ne?",
+    "Na. Bi operatorê xizmetê re kontrol bike."
+   ],
+   [
+    "Bisîkleta min li wir ewle ye?",
+    "Nexşe nikare vê soz bide. Qefleke baş bi kar bîne."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "limited": "sînordar",
+  "bicycle_parking": "parka bisîkletan",
+  "bicycle_repair_station": "sekûya tamîrê ya xwe-xizmetî",
+  "bicycle_rental": "kirêkirina bisîkletan",
+  "bicycle": "dikana bisîkletan",
+  "stands": "sekû",
+  "wall_loops": "refên ku tekerê diçemînin",
+  "rack": "ref"
+ },
+ "filters": {
+  "park": "🅿️ Parkkirin",
+  "fix": "🔧 Sekûya tamîrê",
+  "rent": "🚲 Kirêkirin"
+ }
+}

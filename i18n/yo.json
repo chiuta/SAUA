@@ -1,0 +1,65 @@
+{
+ "tagline": "ibi ìdúró, àtúnṣe àti yíyá kẹ̀kẹ́",
+ "singular": "Ojú-ibi kẹ̀kẹ́",
+ "fields": {
+  "amenity": "Irú",
+  "shop": "Irú",
+  "bicycle_parking": "Irú ibi ìdúró",
+  "capacity": "Iye tó lè gbà",
+  "covered": "Ó ní òrùlé",
+  "fee": "Owó ìwọlé",
+  "service:bicycle:repair": "Àtúnṣe",
+  "service:bicycle:pump": "Pọ́ǹpù",
+  "opening_hours": "Àwọn wákàtí",
+  "phone": "Fóònù",
+  "operator": "Olùṣàkóso"
+ },
+ "reports": {
+  "ok": "✅ Ó ń ṣiṣẹ́",
+  "broken": "🛠️ Ó bàjẹ́ tàbí ó ti pa",
+  "gone": "❓ Kò sí mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni kí n fi kẹ̀kẹ́ mi sí?",
+  "lead": "Ibi ìdúró kẹ̀kẹ́, ibi àtúnṣe, ibi yíyá àti ilé ìtajà kẹ̀kẹ́ ní Romania, láti OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Táyà jò lójú ọ̀nà",
+    "Wá ibi àtúnṣe tí o lè lò fúnra rẹ tàbí ilé ìtajà kẹ̀kẹ́ nítòsí."
+   ],
+   [
+    "🅿️",
+    "Ibi láti tì í mọ́",
+    "Wo àwọn ìtì ìdúró tí a sàmì sí àti, níbi tí a mọ̀, bóyá wọ́n ní òrùlé."
+   ]
+  ],
+  "faq": [
+   [
+    "Ṣé ó ń fi iye kẹ̀kẹ́ yíyá tó ṣófo hàn?",
+    "Rárá. Ṣàyẹ̀wò lọ́dọ̀ olùṣàkóso iṣẹ́ náà."
+   ],
+   [
+    "Ṣé kẹ̀kẹ́ mi wà láìléwu níbẹ̀?",
+    "Máàpù náà kò lè ṣèlérí bẹ́ẹ̀. Lo àgádágodo tó dára."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "limited": "ó ní ààlà",
+  "bicycle_parking": "ibi ìdúró kẹ̀kẹ́",
+  "bicycle_repair_station": "ibi àtúnṣe tí a ń lò fúnra ẹni",
+  "bicycle_rental": "yíyá kẹ̀kẹ́",
+  "bicycle": "ilé ìtajà kẹ̀kẹ́",
+  "stands": "àwọn ìtì ìdúró",
+  "wall_loops": "ìtì tó ń di táyà mú (ó lè tẹ táyà)",
+  "rack": "ìtì"
+ },
+ "filters": {
+  "park": "🅿️ Ibi ìdúró",
+  "fix": "🔧 Ibi àtúnṣe",
+  "rent": "🚲 Yíyá"
+ }
+}

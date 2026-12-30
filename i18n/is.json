@@ -1,0 +1,65 @@
+{
+ "tagline": "hjólastæði, viðgerðir og leiga",
+ "singular": "Hjólastaður",
+ "fields": {
+  "amenity": "Tegund",
+  "shop": "Tegund",
+  "bicycle_parking": "Gerð stæðis",
+  "capacity": "Rými",
+  "covered": "Yfirbyggt",
+  "fee": "Aðgangseyrir",
+  "service:bicycle:repair": "Viðgerðir",
+  "service:bicycle:pump": "Pumpa",
+  "opening_hours": "Opnunartími",
+  "phone": "Sími",
+  "operator": "Rekstraraðili"
+ },
+ "reports": {
+  "ok": "✅ Virkar",
+  "broken": "🛠️ Bilað eða lokað",
+  "gone": "❓ Horfið"
+ },
+ "landing": {
+  "headline": "Hvar skil ég hjólið eftir?",
+  "lead": "Hjólastæði, viðgerðarstandar, hjólaleigur og hjólaverslanir í Rúmeníu, úr OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Sprungið dekk á leiðinni",
+    "Finndu sjálfsafgreiðslustand eða hjólaverslun í nágrenninu."
+   ],
+   [
+    "🅿️",
+    "Stað til að læsa því",
+    "Sjáðu merktar hjólagrindur og, þar sem það er vitað, hvort þær eru yfirbyggðar."
+   ]
+  ],
+  "faq": [
+   [
+    "Sýnir það hve mörg leiguhjól eru laus?",
+    "Nei. Kannaðu það hjá rekstraraðila þjónustunnar."
+   ],
+   [
+    "Er hjólið mitt öruggt þar?",
+    "Kortið getur ekki lofað því. Notaðu góðan lás."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "limited": "takmarkað",
+  "bicycle_parking": "hjólastæði",
+  "bicycle_repair_station": "viðgerðarstandur með sjálfsafgreiðslu",
+  "bicycle_rental": "hjólaleiga",
+  "bicycle": "hjólaverslun",
+  "stands": "standar",
+  "wall_loops": "gjarðabeyglarar",
+  "rack": "grind"
+ },
+ "filters": {
+  "park": "🅿️ Stæði",
+  "fix": "🔧 Viðgerðarstandur",
+  "rent": "🚲 Leiga"
+ }
+}

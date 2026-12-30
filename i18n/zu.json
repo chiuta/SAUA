@@ -1,0 +1,65 @@
+{
+ "tagline": "ukupaka, ukulungisa nokuqashisa amabhayisikili",
+ "singular": "Iphuzu lamabhayisikili",
+ "fields": {
+  "amenity": "Uhlobo",
+  "shop": "Uhlobo",
+  "bicycle_parking": "Uhlobo lokupaka",
+  "capacity": "Umthamo",
+  "covered": "Lifulelwe",
+  "fee": "Imali yokungena",
+  "service:bicycle:repair": "Ukulungiswa",
+  "service:bicycle:pump": "Iphampu",
+  "opening_hours": "Amahora",
+  "phone": "Ucingo",
+  "operator": "Umsebenzisi ophethe"
+ },
+ "reports": {
+  "ok": "✅ Iyasebenza",
+  "broken": "🛠️ Kuphukile noma kuvaliwe",
+  "gone": "❓ Akusekho"
+ },
+ "landing": {
+  "headline": "Ngilishiyaphi ibhayisikili lami?",
+  "lead": "Ukupaka amabhayisikili, izindawo zokuzilungisela, ukuqashisa nezitolo zamabhayisikili eRomania, okuvela ku-OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Isondo liphelelwe umoya endleleni",
+    "Thola isiteshi sokuzilungisela noma isitolo samabhayisikili eseduze."
+   ],
+   [
+    "🅿️",
+    "Lapho ungalikhiya khona",
+    "Bona ama-rack amakiwe futhi, lapho kwaziwa, ukuthi afulelwe yini."
+   ]
+  ],
+  "faq": [
+   [
+    "Ingabe ibonisa ukuthi mangaki amabhayisikili aqashiswayo akhululekile?",
+    "Cha. Buza umphathi wesevisi."
+   ],
+   [
+    "Ingabe ibhayisikili lami liphephile lapho?",
+    "Imephu ayinakukuthembisa lokho. Sebenzisa isikhiye esiqinile."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "limited": "kulinganiselwe",
+  "bicycle_parking": "ukupaka amabhayisikili",
+  "bicycle_repair_station": "isiteshi sokuzilungisela",
+  "bicycle_rental": "ukuqashisa amabhayisikili",
+  "bicycle": "isitolo samabhayisikili",
+  "stands": "izigxobo zokumisa",
+  "wall_loops": "ama-rack agoba amasondo",
+  "rack": "i-rack"
+ },
+ "filters": {
+  "park": "🅿️ Ukupaka",
+  "fix": "🔧 Isiteshi sokulungisa",
+  "rent": "🚲 Ukuqashisa"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "tagline": "baarkin, dayactir iyo kiro baaskiil",
+ "singular": "Goob baaskiil",
+ "fields": {
+  "amenity": "Nooca",
+  "shop": "Nooca",
+  "bicycle_parking": "Habka baarkinka",
+  "capacity": "Awoodda (tirada)",
+  "covered": "Wuu daboolan yahay",
+  "fee": "Khidmad",
+  "service:bicycle:repair": "Dayactir",
+  "service:bicycle:pump": "Bamka",
+  "opening_hours": "Saacadaha",
+  "phone": "Telefoon",
+  "operator": "Hawlwadeenka"
+ },
+ "reports": {
+  "ok": "✅ Wuu shaqeynayaa",
+  "broken": "🛠️ Jaban ama xiran",
+  "gone": "❓ Ma joogo"
+ },
+ "landing": {
+  "headline": "Xaggee baaskiilkayga uga tagaa?",
+  "lead": "Baarkinka baaskiillada, meelaha dayactirka, kirada iyo dukaamada baaskiillada ee Romania, oo laga soo qaatay OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Taayir hawadu ka baxday jidka",
+    "Hel meel aad naftaada wax ku dayactirto ama dukaan baaskiil oo dhow."
+   ],
+   [
+    "🅿️",
+    "Meel aad ku xirto",
+    "Arag meelaha baaskiilka lagu xiro ee calaamadsan iyo, meesha la yaqaan, inay daboolan yihiin."
+   ]
+  ],
+  "faq": [
+   [
+    "Ma muujisaa immisa baaskiil oo kiro ah oo bannaan?",
+    "Maya. Ka hubi hawlwadeenka adeegga."
+   ],
+   [
+    "Baaskiilkaygu halkaas ma ammaan baa?",
+    "Khariidaddu taas ma ballan qaadi karto. Isticmaal quful wanaagsan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "limited": "xaddidan",
+  "bicycle_parking": "baarkin baaskiil",
+  "bicycle_repair_station": "meel aad naftaada ku dayactirto",
+  "bicycle_rental": "kiro baaskiil",
+  "bicycle": "dukaan baaskiil",
+  "stands": "meelaha joogsiga",
+  "wall_loops": "kuwa giraangirta qalloociya",
+  "rack": "raafka baaskiilka"
+ },
+ "filters": {
+  "park": "🅿️ Baarkin",
+  "fix": "🔧 Meel dayactir",
+  "rent": "🚲 Kiro"
+ }
+}

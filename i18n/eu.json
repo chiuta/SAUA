@@ -1,0 +1,65 @@
+{
+ "tagline": "bizikleten aparkalekuak, konponketa eta alokairua",
+ "singular": "Bizikleta-puntua",
+ "fields": {
+  "amenity": "Mota",
+  "shop": "Mota",
+  "bicycle_parking": "Aparkaleku mota",
+  "capacity": "Edukiera",
+  "covered": "Estalia",
+  "fee": "Sarrera-saria",
+  "service:bicycle:repair": "Konponketak",
+  "service:bicycle:pump": "Ponpa",
+  "opening_hours": "Ordutegia",
+  "phone": "Telefonoa",
+  "operator": "Operadorea"
+ },
+ "reports": {
+  "ok": "✅ Badabil",
+  "broken": "🛠️ Hautsita edo itxita",
+  "gone": "❓ Desagertuta"
+ },
+ "landing": {
+  "headline": "Non utziko dut bizikleta?",
+  "lead": "Errumaniako bizikleta-aparkalekuak, konponketa-postuak, alokairuak eta bizikleta-dendak, OpenStreetMap-etik.",
+  "cards": [
+   [
+    "🔧",
+    "Gurpila zulatu zaizu bidean?",
+    "Bilatu inguruan autozerbitzuko postu bat edo bizikleta-denda bat."
+   ],
+   [
+    "🅿️",
+    "Non lotu",
+    "Ikusi etiketatutako euskarriak eta, jakina denean, estalita dauden."
+   ]
+  ],
+  "faq": [
+   [
+    "Alokatzeko zenbat bizikleta libre dauden erakusten du?",
+    "Ez. Galdetu zerbitzuaren operadoreari."
+   ],
+   [
+    "Seguru dago bizikleta bertan?",
+    "Mapak ezin du hori agindu. Erabili giltzarrapo on bat."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "limited": "mugatua",
+  "bicycle_parking": "bizikleta-aparkalekua",
+  "bicycle_repair_station": "autozerbitzuko konponketa-postua",
+  "bicycle_rental": "bizikleta-alokairua",
+  "bicycle": "bizikleta-denda",
+  "stands": "euskarri bertikalak",
+  "wall_loops": "gurpil-tolesgarri euskarriak",
+  "rack": "euskarria"
+ },
+ "filters": {
+  "park": "🅿️ Aparkalekua",
+  "fix": "🔧 Konponketa-postua",
+  "rent": "🚲 Alokairua"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "tagline": "ajiyar keke, gyara da haya",
+ "singular": "Wurin keke",
+ "fields": {
+  "amenity": "Iri",
+  "shop": "Iri",
+  "bicycle_parking": "Salon ajiyewa",
+  "capacity": "Yawan da zai ɗauka",
+  "covered": "Mai rufi",
+  "fee": "Kuɗin shiga",
+  "service:bicycle:repair": "Gyare-gyare",
+  "service:bicycle:pump": "Famfon iska",
+  "opening_hours": "Lokutan aiki",
+  "phone": "Waya",
+  "operator": "Mai gudanarwa"
+ },
+ "reports": {
+  "ok": "✅ Yana aiki",
+  "broken": "🛠️ Ya lalace ko a rufe",
+  "gone": "❓ Ya ɓace"
+ },
+ "landing": {
+  "headline": "A ina zan ajiye kekena?",
+  "lead": "Wuraren ajiye keke, wuraren gyara, haya da shagunan keke a Romania, daga OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Taya ta sace a hanya",
+    "Nemo wurin gyara da kanka ko shagon keke a kusa."
+   ],
+   [
+    "🅿️",
+    "Wurin kulle shi",
+    "Duba wuraren ajiye keke da aka yi wa alama kuma, inda aka sani, ko suna da rufi."
+   ]
+  ],
+  "faq": [
+   [
+    "Yana nuna adadin kekunan haya da suke akwai?",
+    "A'a. Tambayi mai gudanar da sabis ɗin."
+   ],
+   [
+    "Kekena zai kasance lafiya a can?",
+    "Taswirar ba za ta iya yin wannan alkawarin ba. Yi amfani da kwaɗo mai kyau."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "limited": "mai iyaka",
+  "bicycle_parking": "wurin ajiye keke",
+  "bicycle_repair_station": "wurin gyaran keke da kanka",
+  "bicycle_rental": "hayar keke",
+  "bicycle": "shagon keke",
+  "stands": "sandunan ajiyewa",
+  "wall_loops": "masu lanƙwasa taya",
+  "rack": "rakin keke"
+ },
+ "filters": {
+  "park": "🅿️ Wurin ajiyewa",
+  "fix": "🔧 Wurin gyara",
+  "rent": "🚲 Haya"
+ }
+}

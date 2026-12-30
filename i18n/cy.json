@@ -1,0 +1,65 @@
+{
+ "tagline": "parcio, trwsio a llogi beiciau",
+ "singular": "Pwynt beiciau",
+ "fields": {
+  "amenity": "Math",
+  "shop": "Math",
+  "bicycle_parking": "Dull parcio",
+  "capacity": "Lle i",
+  "covered": "Dan do",
+  "fee": "Tâl mynediad",
+  "service:bicycle:repair": "Atgyweiriadau",
+  "service:bicycle:pump": "Pwmp",
+  "opening_hours": "Oriau",
+  "phone": "Ffôn",
+  "operator": "Gweithredwr"
+ },
+ "reports": {
+  "ok": "✅ Yn gweithio",
+  "broken": "🛠️ Wedi torri neu ar gau",
+  "gone": "❓ Wedi mynd"
+ },
+ "landing": {
+  "headline": "Ble ga i adael fy meic?",
+  "lead": "Mannau parcio beiciau, standiau trwsio, llogi a siopau beiciau yn Rwmania, o OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Teiar fflat ar y ffordd",
+    "Dewch o hyd i stand hunanwasanaeth neu siop feiciau gerllaw."
+   ],
+   [
+    "🅿️",
+    "Rhywle i'w gloi",
+    "Gweld raciau wedi'u tagio ac, lle mae'n hysbys, a ydynt dan do."
+   ]
+  ],
+  "faq": [
+   [
+    "Ydy'n dangos faint o feiciau llogi sy'n rhydd?",
+    "Nac ydy. Holwch weithredwr y gwasanaeth."
+   ],
+   [
+    "Ydy fy meic yn ddiogel yno?",
+    "Ni all y map addo hynny. Defnyddiwch glo da."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "limited": "cyfyngedig",
+  "bicycle_parking": "parcio beiciau",
+  "bicycle_repair_station": "stand trwsio hunanwasanaeth",
+  "bicycle_rental": "llogi beiciau",
+  "bicycle": "siop feiciau",
+  "stands": "standiau",
+  "wall_loops": "plygwyr olwynion",
+  "rack": "rac"
+ },
+ "filters": {
+  "park": "🅿️ Parcio",
+  "fix": "🔧 Stand trwsio",
+  "rent": "🚲 Llogi"
+ }
+}
