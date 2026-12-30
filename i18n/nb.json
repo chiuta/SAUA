@@ -1,0 +1,65 @@
+{
+ "tagline": "sykkelparkering, reparasjon og utleie",
+ "singular": "Sykkelpunkt",
+ "fields": {
+  "amenity": "Type",
+  "shop": "Type",
+  "bicycle_parking": "Parkeringstype",
+  "capacity": "Kapasitet",
+  "covered": "Under tak",
+  "fee": "Avgift",
+  "service:bicycle:repair": "Reparasjoner",
+  "service:bicycle:pump": "Pumpe",
+  "opening_hours": "Åpningstider",
+  "phone": "Telefon",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "broken": "🛠️ Ødelagt eller stengt",
+  "gone": "❓ Borte"
+ },
+ "landing": {
+  "headline": "Hvor setter jeg fra meg sykkelen?",
+  "lead": "Sykkelparkering, reparasjonsstativer, utleie og sykkelbutikker i Romania, fra OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Punktert på veien",
+    "Finn et selvbetjent reparasjonsstativ eller en sykkelbutikk i nærheten."
+   ],
+   [
+    "🅿️",
+    "Et sted å låse den",
+    "Se merkede sykkelstativer og, der det er kjent, om de har tak."
+   ]
+  ],
+  "faq": [
+   [
+    "Viser den hvor mange bysykler som er ledige?",
+    "Nei. Sjekk med tjenesteoperatøren."
+   ],
+   [
+    "Er sykkelen min trygg der?",
+    "Det kan ikke kartet love. Bruk en god lås."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "limited": "begrenset",
+  "bicycle_parking": "sykkelparkering",
+  "bicycle_repair_station": "selvbetjent reparasjonsstativ",
+  "bicycle_rental": "sykkelutleie",
+  "bicycle": "sykkelbutikk",
+  "stands": "stativer",
+  "wall_loops": "hjulklemmestativ",
+  "rack": "stativ"
+ },
+ "filters": {
+  "park": "🅿️ Parkering",
+  "fix": "🔧 Reparasjonsstativ",
+  "rent": "🚲 Utleie"
+ }
+}

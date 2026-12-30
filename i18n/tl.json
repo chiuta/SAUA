@@ -1,0 +1,65 @@
+{
+ "tagline": "paradahan, pagkukumpuni at pagrenta ng bisikleta",
+ "singular": "Puntong pambisikleta",
+ "fields": {
+  "amenity": "Uri",
+  "shop": "Uri",
+  "bicycle_parking": "Uri ng paradahan",
+  "capacity": "Kapasidad",
+  "covered": "May bubong",
+  "fee": "Bayad",
+  "service:bicycle:repair": "Mga pagkukumpuni",
+  "service:bicycle:pump": "Bomba",
+  "opening_hours": "Oras",
+  "phone": "Telepono",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Gumagana",
+  "broken": "🛠️ Sira o sarado",
+  "gone": "❓ Wala na"
+ },
+ "landing": {
+  "headline": "Saan ko iiwan ang bisikleta ko?",
+  "lead": "Paradahan ng bisikleta, repair stand, rentahan at tindahan ng bisikleta sa Romania, mula sa OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Flat sa daan",
+    "Humanap ng self-service stand o tindahan ng bisikleta sa malapit."
+   ],
+   [
+    "🅿️",
+    "Mapagkakandaduhan",
+    "Tingnan ang mga naka-tag na rack at, kung alam, kung may bubong ang mga ito."
+   ]
+  ],
+  "faq": [
+   [
+    "Ipinapakita ba kung ilan ang libreng bisikletang pangrenta?",
+    "Hindi. Alamin sa operator ng serbisyo."
+   ],
+   [
+    "Ligtas ba ang bisikleta ko roon?",
+    "Hindi iyon maipapangako ng mapa. Gumamit ng matibay na kandado."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "limited": "limitado",
+  "bicycle_parking": "paradahan ng bisikleta",
+  "bicycle_repair_station": "self-service na repair stand",
+  "bicycle_rental": "pagrenta ng bisikleta",
+  "bicycle": "tindahan ng bisikleta",
+  "stands": "mga stand",
+  "wall_loops": "sabitan sa gulong",
+  "rack": "rack"
+ },
+ "filters": {
+  "park": "🅿️ Paradahan",
+  "fix": "🔧 Repair stand",
+  "rent": "🚲 Rentahan"
+ }
+}
