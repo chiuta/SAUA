@@ -1,0 +1,65 @@
+{
+ "tagline": "parkir, bengkel, dan sewa sepeda",
+ "singular": "Titik sepeda",
+ "fields": {
+  "amenity": "Jenis",
+  "shop": "Jenis",
+  "bicycle_parking": "Model parkir",
+  "capacity": "Kapasitas",
+  "covered": "Beratap",
+  "fee": "Tiket masuk",
+  "service:bicycle:repair": "Perbaikan",
+  "service:bicycle:pump": "Pompa",
+  "opening_hours": "Jam buka",
+  "phone": "Telepon",
+  "operator": "Operator"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "broken": "🛠️ Rusak atau tutup",
+  "gone": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Di mana saya memarkir sepeda?",
+  "lead": "Parkir sepeda, tiang perbaikan, penyewaan, dan toko sepeda di Rumania, dari OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Ban kempis di jalan",
+    "Temukan tiang swalayan atau toko sepeda terdekat."
+   ],
+   [
+    "🅿️",
+    "Tempat mengunci sepeda",
+    "Lihat rak yang ditandai dan, bila diketahui, apakah beratap."
+   ]
+  ],
+  "faq": [
+   [
+    "Apakah menampilkan jumlah sepeda sewa yang tersedia?",
+    "Tidak. Tanyakan operator layanan."
+   ],
+   [
+    "Amankah sepeda saya di sana?",
+    "Peta tidak bisa menjamin itu. Gunakan kunci yang baik."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terbatas",
+  "bicycle_parking": "parkir sepeda",
+  "bicycle_repair_station": "tiang perbaikan swalayan",
+  "bicycle_rental": "sewa sepeda",
+  "bicycle": "toko sepeda",
+  "stands": "tiang penyangga",
+  "wall_loops": "penjepit roda",
+  "rack": "rak"
+ },
+ "filters": {
+  "park": "🅿️ Parkir",
+  "fix": "🔧 Tiang perbaikan",
+  "rent": "🚲 Sewa"
+ }
+}
