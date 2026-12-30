@@ -1,0 +1,65 @@
+{
+ "tagline": "cykelparkering, reparation och uthyrning",
+ "singular": "Cykelpunkt",
+ "fields": {
+  "amenity": "Typ",
+  "shop": "Typ",
+  "bicycle_parking": "Typ av parkering",
+  "capacity": "Kapacitet",
+  "covered": "Under tak",
+  "fee": "Avgift",
+  "service:bicycle:repair": "Reparationer",
+  "service:bicycle:pump": "Pump",
+  "opening_hours": "Öppettider",
+  "phone": "Telefon",
+  "operator": "Operatör"
+ },
+ "reports": {
+  "ok": "✅ Fungerar",
+  "broken": "🛠️ Trasigt eller stängt",
+  "gone": "❓ Borta"
+ },
+ "landing": {
+  "headline": "Var ställer jag cykeln?",
+  "lead": "Cykelparkeringar, mekstationer, uthyrning och cykelaffärer i Rumänien från OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Punka på vägen",
+    "Hitta en mekstation eller cykelaffär i närheten."
+   ],
+   [
+    "🅿️",
+    "Någonstans att låsa den",
+    "Se registrerade ställ och, där det är känt, om de har tak."
+   ]
+  ],
+  "faq": [
+   [
+    "Visas antalet lediga hyrcyklar?",
+    "Nej. Fråga tjänsteleverantören."
+   ],
+   [
+    "Står cykeln säkert där?",
+    "Det kan kartan inte lova. Använd ett bra lås."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begränsat",
+  "bicycle_parking": "cykelparkering",
+  "bicycle_repair_station": "mekstation",
+  "bicycle_rental": "cykeluthyrning",
+  "bicycle": "cykelaffär",
+  "stands": "bågar",
+  "wall_loops": "hjulfack",
+  "rack": "stång"
+ },
+ "filters": {
+  "park": "🅿️ Parkering",
+  "fix": "🔧 Mekstation",
+  "rent": "🚲 Uthyrning"
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "tagline": "pyöräpysäköinti, huolto ja vuokraus",
+ "singular": "Pyöräpiste",
+ "fields": {
+  "amenity": "Tyyppi",
+  "shop": "Tyyppi",
+  "bicycle_parking": "Pysäköintityyppi",
+  "capacity": "Paikkamäärä",
+  "covered": "Katettu",
+  "fee": "Pääsymaksu",
+  "service:bicycle:repair": "Korjaukset",
+  "service:bicycle:pump": "Pumppu",
+  "opening_hours": "Aukioloajat",
+  "phone": "Puhelin",
+  "operator": "Ylläpitäjä"
+ },
+ "reports": {
+  "ok": "✅ Toimii",
+  "broken": "🛠️ Rikki tai suljettu",
+  "gone": "❓ Kadonnut"
+ },
+ "landing": {
+  "headline": "Minne jätän pyörän?",
+  "lead": "Romanian pyöräpysäköinnit, huoltotelineet, vuokraamot ja pyöräkaupat OpenStreetMapista.",
+  "cards": [
+   [
+    "🔧",
+    "Rengas puhki matkalla",
+    "Etsi läheltä huoltoteline tai pyöräliike."
+   ],
+   [
+    "🅿️",
+    "Paikka lukita",
+    "Katso merkityt telineet ja, jos tiedossa, onko katos."
+   ]
+  ],
+  "faq": [
+   [
+    "Näkyvätkö vapaat vuokrapyörät?",
+    "Ei. Kysy palveluntarjoajalta."
+   ],
+   [
+    "Onko pyöräni siellä turvassa?",
+    "Kartta ei voi luvata sitä. Käytä hyvää lukkoa."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "limited": "rajoitettu",
+  "bicycle_parking": "pyöräpysäköinti",
+  "bicycle_repair_station": "itsepalveluhuoltoteline",
+  "bicycle_rental": "pyörävuokraus",
+  "bicycle": "pyöräliike",
+  "stands": "kaaritelineet",
+  "wall_loops": "vanteenvääntäjät",
+  "rack": "tanko"
+ },
+ "filters": {
+  "park": "🅿️ Pysäköinti",
+  "fix": "🔧 Huoltoteline",
+  "rent": "🚲 Vuokraus"
+ }
+}

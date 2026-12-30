@@ -1,0 +1,65 @@
+{
+ "tagline": "páirceáil, deisiú agus cíos rothar",
+ "singular": "Pointe rothar",
+ "fields": {
+  "amenity": "Cineál",
+  "shop": "Cineál",
+  "bicycle_parking": "Stíl pháirceála",
+  "capacity": "Toilleadh",
+  "covered": "Faoi dhíon",
+  "fee": "Táille",
+  "service:bicycle:repair": "Deisiúcháin",
+  "service:bicycle:pump": "Caidéal",
+  "opening_hours": "Uaireanta",
+  "phone": "Fón",
+  "operator": "Oibreoir"
+ },
+ "reports": {
+  "ok": "✅ Ag obair",
+  "broken": "🛠️ Briste nó dúnta",
+  "gone": "❓ Imithe"
+ },
+ "landing": {
+  "headline": "Cá bhfágfaidh mé mo rothar?",
+  "lead": "Páirceáil rothar, seastáin deisiúcháin, cíos agus siopaí rothar sa Rómáin, ó OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Bonn ligthe ar an mbóthar",
+    "Aimsigh seastán féinseirbhíse nó siopa rothar in aice láimhe."
+   ],
+   [
+    "🅿️",
+    "Áit le glas a chur air",
+    "Féach na racaí marcáilte agus, áit a bhfuil a fhios, an bhfuil díon orthu."
+   ]
+  ],
+  "faq": [
+   [
+    "An dtaispeánann sí cé mhéad rothar ar cíos atá saor?",
+    "Ní thaispeánann. Seiceáil le hoibreoir na seirbhíse."
+   ],
+   [
+    "An mbeidh mo rothar sábháilte ansin?",
+    "Ní féidir leis an léarscáil é sin a ghealladh. Úsáid glas maith."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "limited": "teoranta",
+  "bicycle_parking": "páirceáil rothar",
+  "bicycle_repair_station": "seastán deisiúcháin féinseirbhíse",
+  "bicycle_rental": "cíos rothar",
+  "bicycle": "siopa rothar",
+  "stands": "seastáin",
+  "wall_loops": "clampaí rotha",
+  "rack": "ráille"
+ },
+ "filters": {
+  "park": "🅿️ Páirceáil",
+  "fix": "🔧 Seastán deisiúcháin",
+  "rent": "🚲 Cíos"
+ }
+}

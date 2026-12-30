@@ -1,0 +1,65 @@
+{
+ "tagline": "velonovietnes, remonts un noma",
+ "singular": "Velopunkts",
+ "fields": {
+  "amenity": "Tips",
+  "shop": "Tips",
+  "bicycle_parking": "Novietnes veids",
+  "capacity": "Ietilpība",
+  "covered": "Zem jumta",
+  "fee": "Ieejas maksa",
+  "service:bicycle:repair": "Remonts",
+  "service:bicycle:pump": "Pumpis",
+  "opening_hours": "Darba laiks",
+  "phone": "Tālrunis",
+  "operator": "Apsaimniekotājs"
+ },
+ "reports": {
+  "ok": "✅ Darbojas",
+  "broken": "🛠️ Bojāts vai slēgts",
+  "gone": "❓ Pazudis"
+ },
+ "landing": {
+  "headline": "Kur atstāt velosipēdu?",
+  "lead": "Velonovietnes, remonta statīvi, nomas punkti un veloveikali Rumānijā no OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Tukša riepa ceļā",
+    "Atrodi tuvumā pašapkalpošanās statīvu vai velodarbnīcu."
+   ],
+   [
+    "🅿️",
+    "Kur pieslēgt",
+    "Apskati atzīmētos statīvus un, ja zināms, vai tie ir zem jumta."
+   ]
+  ],
+  "faq": [
+   [
+    "Vai rāda brīvos nomas velosipēdus?",
+    "Nē. Jautā pakalpojuma sniedzējam."
+   ],
+   [
+    "Vai velosipēds tur būs drošībā?",
+    "Karte to nevar apsolīt. Lieto labu slēdzeni."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "limited": "ierobežota",
+  "bicycle_parking": "velonovietne",
+  "bicycle_repair_station": "pašapkalpošanās remonta statīvs",
+  "bicycle_rental": "velonoma",
+  "bicycle": "veloveikals",
+  "stands": "loka statīvi",
+  "wall_loops": "riteņu turētāji",
+  "rack": "stienis"
+ },
+ "filters": {
+  "park": "🅿️ Novietne",
+  "fix": "🔧 Remonta statīvs",
+  "rent": "🚲 Noma"
+ }
+}

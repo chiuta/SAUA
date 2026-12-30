@@ -1,0 +1,65 @@
+{
+ "tagline": "dviračių stovai, remontas ir nuoma",
+ "singular": "Dviračių punktas",
+ "fields": {
+  "amenity": "Tipas",
+  "shop": "Tipas",
+  "bicycle_parking": "Stovo tipas",
+  "capacity": "Talpa",
+  "covered": "Po stogu",
+  "fee": "Mokestis",
+  "service:bicycle:repair": "Remontas",
+  "service:bicycle:pump": "Pompa",
+  "opening_hours": "Darbo laikas",
+  "phone": "Telefonas",
+  "operator": "Operatorius"
+ },
+ "reports": {
+  "ok": "✅ Veikia",
+  "broken": "🛠️ Sugedę ar uždaryta",
+  "gone": "❓ Dingusi"
+ },
+ "landing": {
+  "headline": "Kur palikti dviratį?",
+  "lead": "Dviračių stovai, remonto stotelės, nuoma ir dviračių parduotuvės Rumunijoje iš OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Kelyje nuleido padangą",
+    "Raskite netoliese savitarnos stotelę ar dviračių dirbtuves."
+   ],
+   [
+    "🅿️",
+    "Kur prirakinti",
+    "Peržiūrėkite pažymėtus stovus ir, jei žinoma, ar jie po stogu."
+   ]
+  ],
+  "faq": [
+   [
+    "Ar rodo laisvus nuomos dviračius?",
+    "Ne. Klauskite paslaugos teikėjo."
+   ],
+   [
+    "Ar dviratis ten bus saugus?",
+    "Žemėlapis to pažadėti negali. Naudokite gerą spyną."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "limited": "ribota",
+  "bicycle_parking": "dviračių stovas",
+  "bicycle_repair_station": "savitarnos remonto stotelė",
+  "bicycle_rental": "dviračių nuoma",
+  "bicycle": "dviračių parduotuvė",
+  "stands": "lankiniai stovai",
+  "wall_loops": "ratų laikikliai",
+  "rack": "skersinis"
+ },
+ "filters": {
+  "park": "🅿️ Stovai",
+  "fix": "🔧 Remonto stotelė",
+  "rent": "🚲 Nuoma"
+ }
+}

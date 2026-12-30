@@ -1,0 +1,65 @@
+{
+ "tagline": "parkiranje, popravilo in izposoja koles",
+ "singular": "Kolesarska točka",
+ "fields": {
+  "amenity": "Vrsta",
+  "shop": "Vrsta",
+  "bicycle_parking": "Vrsta parkirišča",
+  "capacity": "Zmogljivost",
+  "covered": "Pokrito",
+  "fee": "Vstopnina",
+  "service:bicycle:repair": "Popravila",
+  "service:bicycle:pump": "Tlačilka",
+  "opening_hours": "Delovni čas",
+  "phone": "Telefon",
+  "operator": "Upravljavec"
+ },
+ "reports": {
+  "ok": "✅ Deluje",
+  "broken": "🛠️ Pokvarjeno ali zaprto",
+  "gone": "❓ Ni več"
+ },
+ "landing": {
+  "headline": "Kje pustim kolo?",
+  "lead": "Kolesarska parkirišča, servisna stojala, izposoje in kolesarske trgovine v Romuniji iz OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Prazna guma na poti",
+    "Poiščite samopostrežno stojalo ali servis v bližini."
+   ],
+   [
+    "🅿️",
+    "Kje ga priklenem",
+    "Oglejte si označena stojala in, kjer je znano, ali so pokrita."
+   ]
+  ],
+  "faq": [
+   [
+    "Kaže prosta izposojna kolesa?",
+    "Ne. Preverite pri ponudniku."
+   ],
+   [
+    "Je kolo tam varno?",
+    "Zemljevid tega ne more obljubiti. Uporabite dobro ključavnico."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "limited": "omejeno",
+  "bicycle_parking": "kolesarsko parkirišče",
+  "bicycle_repair_station": "samopostrežno servisno stojalo",
+  "bicycle_rental": "izposoja koles",
+  "bicycle": "kolesarska trgovina",
+  "stands": "loki",
+  "wall_loops": "stojala za kolo spredaj",
+  "rack": "drog"
+ },
+ "filters": {
+  "park": "🅿️ Parkirišča",
+  "fix": "🔧 Servisno stojalo",
+  "rent": "🚲 Izposoja"
+ }
+}

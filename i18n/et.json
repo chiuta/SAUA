@@ -1,0 +1,65 @@
+{
+ "tagline": "rattaparklad, remont ja laenutus",
+ "singular": "Rattapunkt",
+ "fields": {
+  "amenity": "Tüüp",
+  "shop": "Tüüp",
+  "bicycle_parking": "Parkla tüüp",
+  "capacity": "Mahutavus",
+  "covered": "Katusega",
+  "fee": "Piletiraha",
+  "service:bicycle:repair": "Remont",
+  "service:bicycle:pump": "Pump",
+  "opening_hours": "Lahtiolekuajad",
+  "phone": "Telefon",
+  "operator": "Haldaja"
+ },
+ "reports": {
+  "ok": "✅ Töötab",
+  "broken": "🛠️ Katki või suletud",
+  "gone": "❓ Kadunud"
+ },
+ "landing": {
+  "headline": "Kuhu ratta jätta?",
+  "lead": "Rumeenia rattaparklad, remondipostid, laenutused ja rattapoed OpenStreetMapist.",
+  "cards": [
+   [
+    "🔧",
+    "Teel rehv tühi",
+    "Leia lähedalt iseteeninduspost või rattapood."
+   ],
+   [
+    "🅿️",
+    "Koht lukustamiseks",
+    "Vaata märgitud rattahoidjaid ja kui teada, kas need on katuse all."
+   ]
+  ],
+  "faq": [
+   [
+    "Kas näitab vabu laenurattaid?",
+    "Ei. Küsi teenusepakkujalt."
+   ],
+   [
+    "Kas ratas on seal turvaliselt?",
+    "Kaart ei saa seda lubada. Kasuta head lukku."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "limited": "piiratud",
+  "bicycle_parking": "rattaparkla",
+  "bicycle_repair_station": "iseteeninduslik remondipost",
+  "bicycle_rental": "rattalaenutus",
+  "bicycle": "rattapood",
+  "stands": "rattahoidjad",
+  "wall_loops": "rattaklambrid",
+  "rack": "lati külge"
+ },
+ "filters": {
+  "park": "🅿️ Parkla",
+  "fix": "🔧 Remondipost",
+  "rent": "🚲 Laenutus"
+ }
+}

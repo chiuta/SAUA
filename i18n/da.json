@@ -1,0 +1,65 @@
+{
+ "tagline": "cykelparkering, reparation og udlejning",
+ "singular": "Cykelpunkt",
+ "fields": {
+  "amenity": "Type",
+  "shop": "Type",
+  "bicycle_parking": "Parkeringstype",
+  "capacity": "Kapacitet",
+  "covered": "Overdækket",
+  "fee": "Entré",
+  "service:bicycle:repair": "Reparationer",
+  "service:bicycle:pump": "Pumpe",
+  "opening_hours": "Åbningstider",
+  "phone": "Telefon",
+  "operator": "Operatør"
+ },
+ "reports": {
+  "ok": "✅ Virker",
+  "broken": "🛠️ Defekt eller lukket",
+  "gone": "❓ Væk"
+ },
+ "landing": {
+  "headline": "Hvor stiller jeg cyklen?",
+  "lead": "Cykelparkering, reparationsstandere, udlejning og cykelhandlere i Rumænien fra OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Punkteret på vejen",
+    "Find en selvbetjeningsstander eller cykelhandler i nærheden."
+   ],
+   [
+    "🅿️",
+    "Et sted at låse den",
+    "Se registrerede stativer og, hvor det vides, om de er overdækkede."
+   ]
+  ],
+  "faq": [
+   [
+    "Vises antallet af ledige lejecykler?",
+    "Nej. Spørg udbyderen."
+   ],
+   [
+    "Er min cykel sikker dér?",
+    "Det kan kortet ikke love. Brug en god lås."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "limited": "begrænset",
+  "bicycle_parking": "cykelparkering",
+  "bicycle_repair_station": "selvbetjent reparationsstander",
+  "bicycle_rental": "cykeludlejning",
+  "bicycle": "cykelhandel",
+  "stands": "stativer",
+  "wall_loops": "hjulklemmer",
+  "rack": "stang"
+ },
+ "filters": {
+  "park": "🅿️ Parkering",
+  "fix": "🔧 Reparationsstander",
+  "rent": "🚲 Udlejning"
+ }
+}

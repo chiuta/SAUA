@@ -1,0 +1,65 @@
+{
+ "tagline": "parkeġġ, tiswija u kiri tar-roti",
+ "singular": "Punt tar-roti",
+ "fields": {
+  "amenity": "Tip",
+  "shop": "Tip",
+  "bicycle_parking": "Stil ta’ parkeġġ",
+  "capacity": "Kapaċità",
+  "covered": "Imsaqqaf",
+  "fee": "Dħul bi ħlas",
+  "service:bicycle:repair": "Tiswijiet",
+  "service:bicycle:pump": "Pompa tal-arja",
+  "opening_hours": "Ħinijiet",
+  "phone": "Telefon",
+  "operator": "Operatur"
+ },
+ "reports": {
+  "ok": "✅ Jaħdem",
+  "broken": "🛠️ Miksur jew magħluq",
+  "gone": "❓ M’għadux hemm"
+ },
+ "landing": {
+  "headline": "Fejn inħalli r-rota?",
+  "lead": "Parkeġġi, stands tat-tiswija, kiri u ħwienet tar-roti fir-Rumanija, minn OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Tajer vojt fit-triq",
+    "Sib stand self-service jew ħanut tar-roti fil-qrib."
+   ],
+   [
+    "🅿️",
+    "Fejn tqafilha",
+    "Ara r-racks immarkati u, fejn magħruf, jekk humiex imsaqqfa."
+   ]
+  ],
+  "faq": [
+   [
+    "Turi kemm hemm roti tal-kiri ħielsa?",
+    "Le. Iċċekkja mal-operatur tas-servizz."
+   ],
+   [
+    "Ir-rota tiegħi sikura hemm?",
+    "Il-mappa ma tistax twiegħed dan. Uża katnazz tajjeb."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "limited": "limitat",
+  "bicycle_parking": "parkeġġ tar-roti",
+  "bicycle_repair_station": "stand tat-tiswija self-service",
+  "bicycle_rental": "kiri tar-roti",
+  "bicycle": "ħanut tar-roti",
+  "stands": "stands",
+  "wall_loops": "iżommu r-rota",
+  "rack": "lasta"
+ },
+ "filters": {
+  "park": "🅿️ Parkeġġ",
+  "fix": "🔧 Stand tat-tiswija",
+  "rent": "🚲 Kiri"
+ }
+}

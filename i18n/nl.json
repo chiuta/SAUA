@@ -1,0 +1,65 @@
+{
+ "tagline": "fietsparkeren, reparatie en verhuur",
+ "singular": "Fietspunt",
+ "fields": {
+  "amenity": "Type",
+  "shop": "Type",
+  "bicycle_parking": "Type stalling",
+  "capacity": "Capaciteit",
+  "covered": "Overdekt",
+  "fee": "Toegangsprijs",
+  "service:bicycle:repair": "Reparaties",
+  "service:bicycle:pump": "Pomp",
+  "opening_hours": "Openingstijden",
+  "phone": "Telefoon",
+  "operator": "Exploitant"
+ },
+ "reports": {
+  "ok": "✅ Werkt",
+  "broken": "🛠️ Kapot of gesloten",
+  "gone": "❓ Verdwenen"
+ },
+ "landing": {
+  "headline": "Waar laat ik mijn fiets?",
+  "lead": "Fietsenstallingen, reparatiezuilen, verhuur en fietswinkels in Roemenië uit OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Lekke band onderweg",
+    "Vind een zelfbedieningszuil of fietsenmaker in de buurt."
+   ],
+   [
+    "🅿️",
+    "Ergens om hem vast te zetten",
+    "Bekijk vastgelegde rekken en, waar bekend, of ze overdekt zijn."
+   ]
+  ],
+  "faq": [
+   [
+    "Zie je hoeveel huurfietsen vrij zijn?",
+    "Nee. Vraag het de aanbieder."
+   ],
+   [
+    "Is mijn fiets daar veilig?",
+    "Dat kan de kaart niet beloven. Gebruik een goed slot."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "limited": "beperkt",
+  "bicycle_parking": "fietsenstalling",
+  "bicycle_repair_station": "zelfbedieningsreparatiezuil",
+  "bicycle_rental": "fietsverhuur",
+  "bicycle": "fietswinkel",
+  "stands": "beugels",
+  "wall_loops": "wielklemmen",
+  "rack": "rek"
+ },
+ "filters": {
+  "park": "🅿️ Stalling",
+  "fix": "🔧 Reparatiezuil",
+  "rent": "🚲 Verhuur"
+ }
+}
