@@ -1,0 +1,65 @@
+{
+ "tagline": "parkir, baiki dan sewa basikal",
+ "singular": "Titik basikal",
+ "fields": {
+  "amenity": "Jenis",
+  "shop": "Jenis",
+  "bicycle_parking": "Jenis parkir",
+  "capacity": "Kapasiti",
+  "covered": "Berbumbung",
+  "fee": "Bayaran masuk",
+  "service:bicycle:repair": "Pembaikan",
+  "service:bicycle:pump": "Pam",
+  "opening_hours": "Waktu operasi",
+  "phone": "Telefon",
+  "operator": "Pengendali"
+ },
+ "reports": {
+  "ok": "✅ Berfungsi",
+  "broken": "🛠️ Rosak atau tutup",
+  "gone": "❓ Hilang"
+ },
+ "landing": {
+  "headline": "Di mana hendak letak basikal?",
+  "lead": "Parkir basikal, tiang pembaikan, pusat sewa dan kedai basikal di Romania, daripada OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Tayar pancit di jalan",
+    "Cari stesen layan diri atau kedai basikal berdekatan."
+   ],
+   [
+    "🅿️",
+    "Tempat untuk mengunci",
+    "Lihat rak bertanda dan, jika diketahui, sama ada berbumbung."
+   ]
+  ],
+  "faq": [
+   [
+    "Adakah bilangan basikal sewa yang tersedia dipaparkan?",
+    "Tidak. Semak dengan pengendali perkhidmatan."
+   ],
+   [
+    "Adakah basikal saya selamat di sana?",
+    "Peta tidak boleh menjanjikannya. Guna kunci yang baik."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "limited": "terhad",
+  "bicycle_parking": "parkir basikal",
+  "bicycle_repair_station": "stesen baiki layan diri",
+  "bicycle_rental": "sewa basikal",
+  "bicycle": "kedai basikal",
+  "stands": "tiang",
+  "wall_loops": "alur roda",
+  "rack": "rak"
+ },
+ "filters": {
+  "park": "🅿️ Parkir",
+  "fix": "🔧 Stesen baiki",
+  "rent": "🚲 Sewa"
+ }
+}
