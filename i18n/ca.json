@@ -1,0 +1,65 @@
+{
+ "tagline": "aparcament, reparació i lloguer de bicicletes",
+ "singular": "Punt ciclista",
+ "fields": {
+  "amenity": "Tipus",
+  "shop": "Tipus",
+  "bicycle_parking": "Tipus d'aparcament",
+  "capacity": "Capacitat",
+  "covered": "Cobert",
+  "fee": "Entrada",
+  "service:bicycle:repair": "Reparacions",
+  "service:bicycle:pump": "Manxa",
+  "opening_hours": "Horari",
+  "phone": "Telèfon",
+  "operator": "Operador"
+ },
+ "reports": {
+  "ok": "✅ Funciona",
+  "broken": "🛠️ Avariat o tancat",
+  "gone": "❓ Desaparegut"
+ },
+ "landing": {
+  "headline": "On deixo la bici?",
+  "lead": "Aparcaments per a bicis, punts de reparació, centres de lloguer i botigues de Romania, des d'OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Punxada pel camí",
+    "Trobeu a prop un punt d'autoreparació o una botiga."
+   ],
+   [
+    "🅿️",
+    "On lligar-la",
+    "Mireu els aparcabicis marcats i, si se sap, si són coberts."
+   ]
+  ],
+  "faq": [
+   [
+    "Es veu quantes bicis de lloguer hi ha lliures?",
+    "No. Comproveu-ho amb l'operador del servei."
+   ],
+   [
+    "La bici hi estarà segura?",
+    "Un mapa no ho pot prometre. Useu un bon cadenat."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "limited": "limitat",
+  "bicycle_parking": "aparcabicis",
+  "bicycle_repair_station": "punt d'autoreparació",
+  "bicycle_rental": "lloguer de bicicletes",
+  "bicycle": "botiga de bicicletes",
+  "stands": "pilons",
+  "wall_loops": "ranures per a la roda",
+  "rack": "barres"
+ },
+ "filters": {
+  "park": "🅿️ Aparcament",
+  "fix": "🔧 Reparació",
+  "rent": "🚲 Lloguer"
+ }
+}
