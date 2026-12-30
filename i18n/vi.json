@@ -1,0 +1,65 @@
+{
+ "tagline": "gửi, sửa và thuê xe đạp",
+ "singular": "Điểm xe đạp",
+ "fields": {
+  "amenity": "Loại",
+  "shop": "Loại",
+  "bicycle_parking": "Kiểu chỗ gửi",
+  "capacity": "Sức chứa",
+  "covered": "Có mái che",
+  "fee": "Phí vào cửa",
+  "service:bicycle:repair": "Sửa chữa",
+  "service:bicycle:pump": "Bơm",
+  "opening_hours": "Giờ mở cửa",
+  "phone": "Điện thoại",
+  "operator": "Đơn vị vận hành"
+ },
+ "reports": {
+  "ok": "✅ Hoạt động",
+  "broken": "🛠️ Hỏng hoặc đóng",
+  "gone": "❓ Biến mất"
+ },
+ "landing": {
+  "headline": "Để xe đạp ở đâu?",
+  "lead": "Chỗ gửi xe đạp, trụ sửa xe, điểm thuê và cửa hàng xe đạp ở Romania, từ OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Xẹp lốp giữa đường",
+    "Tìm trụ tự sửa hoặc cửa hàng xe đạp gần đó."
+   ],
+   [
+    "🅿️",
+    "Chỗ để khóa xe",
+    "Xem giá xe đã gắn thẻ và, nếu biết, có mái che hay không."
+   ]
+  ],
+  "faq": [
+   [
+    "Có hiện số xe cho thuê còn trống không?",
+    "Không. Hãy hỏi đơn vị cung cấp dịch vụ."
+   ],
+   [
+    "Xe của tôi để đó có an toàn?",
+    "Bản đồ không thể hứa điều đó. Hãy dùng khóa tốt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "limited": "hạn chế",
+  "bicycle_parking": "chỗ gửi xe đạp",
+  "bicycle_repair_station": "trụ tự sửa xe",
+  "bicycle_rental": "thuê xe đạp",
+  "bicycle": "cửa hàng xe đạp",
+  "stands": "cọc dựng xe",
+  "wall_loops": "khe kẹp bánh",
+  "rack": "giá xe"
+ },
+ "filters": {
+  "park": "🅿️ Gửi xe",
+  "fix": "🔧 Trụ sửa xe",
+  "rent": "🚲 Thuê xe"
+ }
+}
