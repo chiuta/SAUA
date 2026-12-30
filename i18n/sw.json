@@ -1,0 +1,65 @@
+{
+ "tagline": "maegesho, matengenezo na ukodishaji wa baiskeli",
+ "singular": "Kituo cha baiskeli",
+ "fields": {
+  "amenity": "Aina",
+  "shop": "Aina",
+  "bicycle_parking": "Aina ya maegesho",
+  "capacity": "Uwezo",
+  "covered": "Lenye paa",
+  "fee": "Kiingilio",
+  "service:bicycle:repair": "Matengenezo",
+  "service:bicycle:pump": "Pampu",
+  "opening_hours": "Saa za kazi",
+  "phone": "Simu",
+  "operator": "Mwendeshaji"
+ },
+ "reports": {
+  "ok": "✅ Kinafanya kazi",
+  "broken": "🛠️ Imeharibika au imefungwa",
+  "gone": "❓ Imetoweka"
+ },
+ "landing": {
+  "headline": "Niache baiskeli yangu wapi?",
+  "lead": "Maegesho ya baiskeli, stendi za matengenezo, ukodishaji na maduka ya baiskeli nchini Romania, kutoka OpenStreetMap.",
+  "cards": [
+   [
+    "🔧",
+    "Pancha njiani",
+    "Tafuta stendi ya kujihudumia au duka la baiskeli karibu."
+   ],
+   [
+    "🅿️",
+    "Mahali pa kuifunga",
+    "Tazama nguzo zilizowekwa alama na, pale inapojulikana, kama zina paa."
+   ]
+  ],
+  "faq": [
+   [
+    "Je, inaonyesha baiskeli ngapi za kukodi ziko huru?",
+    "Hapana. Uliza mwendeshaji wa huduma."
+   ],
+   [
+    "Je, baiskeli yangu ni salama hapo?",
+    "Ramani haiwezi kuahidi hilo. Tumia kufuli nzuri."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "limited": "kwa kiasi",
+  "bicycle_parking": "maegesho ya baiskeli",
+  "bicycle_repair_station": "stendi ya matengenezo ya kujihudumia",
+  "bicycle_rental": "ukodishaji wa baiskeli",
+  "bicycle": "duka la baiskeli",
+  "stands": "nguzo",
+  "wall_loops": "vishikizo vya gurudumu",
+  "rack": "rafu"
+ },
+ "filters": {
+  "park": "🅿️ Maegesho",
+  "fix": "🔧 Stendi ya matengenezo",
+  "rent": "🚲 Ukodishaji"
+ }
+}
